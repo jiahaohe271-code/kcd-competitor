@@ -24,7 +24,7 @@ def compact_shopify_url(url):
     return url
 
 
-@lru_cache(maxsize=128)
+@lru_cache(maxsize=24)
 def download_image(url):
     url = compact_shopify_url(url)
     request = Request(url, headers={
@@ -47,7 +47,7 @@ def download_image(url):
         raise
 
 
-@lru_cache(maxsize=256)
+@lru_cache(maxsize=24)
 def file_image(path):
     return Path(path).read_bytes()
 
@@ -60,13 +60,14 @@ def shape_label(ratio):
     return "方版"
 
 
-@lru_cache(maxsize=512)
+@lru_cache(maxsize=64)
 def image_features(raw):
     if Image is None:
         raise RuntimeError("当前 Python 未安装 Pillow，外观分析不可用")
     with Image.open(BytesIO(raw)) as opened:
+        # 先在原模式下缩小，再转换色彩模式，避免对全尺寸 RGBA 解码造成内存峰值
+        opened.thumbnail((160, 160), Image.Resampling.LANCZOS)
         image = opened.convert("RGBA")
-        image.thumbnail((160, 160), Image.Resampling.LANCZOS)
         rgb = image.convert("RGB")
         alpha = image.getchannel("A")
         difference = ImageChops.difference(rgb, Image.new("RGB", rgb.size, "white")).convert("L")

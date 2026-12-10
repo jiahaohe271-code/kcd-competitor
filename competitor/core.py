@@ -22,8 +22,10 @@ from urllib.parse import unquote, urljoin, urlparse, urlunparse
 from urllib.request import HTTPRedirectHandler, ProxyHandler, Request, build_opener
 
 try:
+    from . import appearance
     from .appearance import compare_appearance, download_image
 except ImportError:
+    import appearance
     from appearance import compare_appearance, download_image
 try:
     from .learning import correction_for
@@ -54,7 +56,7 @@ MAX_HTML_BYTES = 4 * 1024 * 1024
 DEFAULT_MAX_PRODUCTS = 24
 FULL_SITE_MAX_PRODUCTS = 500
 FULL_SITE_MAX_PAGES = 200
-FETCH_WORKERS = 8
+FETCH_WORKERS = 3
 CATEGORY_ZH = {
     "solar-flood": "太阳能投光灯",
     "work-light": "便携工作灯",
@@ -1167,6 +1169,17 @@ def build_report(products, catalogue, source_url, warnings, pages_fetched, mode=
     }
 
 
+def release_image_caches():
+    """分析结束后释放外观图像缓存并强制回收，避免在 512MB 小内存容器内多次请求累积导致 OOM。"""
+    import gc
+    for cached in (appearance.download_image, appearance.file_image, appearance.image_features):
+        try:
+            cached.cache_clear()
+        except Exception:
+            pass
+    gc.collect()
+
+
 def analyze_website(url, catalogue=None, max_pages=8, allow_private=False, full_site=False, on_progress=None):
     catalogue = catalogue or load_catalogue()
     full_site = bool(full_site or int(max_pages) > 12)
@@ -1291,7 +1304,9 @@ def analyze_website(url, catalogue=None, max_pages=8, allow_private=False, full_
     elif len(products) > max_products:
         warnings.append(f"结果较多，仅展示前 {max_products} 个已识别产品。")
     emit("appearance", "正在生成对比报告")
-    return build_report(products, catalogue, final_url, warnings, fetched, max_products=max_products, on_progress=on_progress)
+    final_report = build_report(products, catalogue, final_url, warnings, fetched, max_products=max_products, on_progress=on_progress)
+    release_image_caches()
+    return final_report
 
 
 def analyze_html(html, url, catalogue=None):
@@ -1301,7 +1316,9 @@ def analyze_html(html, url, catalogue=None):
     if not products:
         products = listing_products(parser, source_url)
     warnings = [] if products else ["这段 HTML 中未识别到产品，请确认复制的是包含产品名称和规格的页面。"]
-    return build_report(products, catalogue, source_url, warnings, 1, mode="html")
+    html_report = build_report(products, catalogue, source_url, warnings, 1, mode="html")
+    release_image_caches()
+    return html_report
 
 
 def finalise_confidence(competitor, match):
@@ -1403,7 +1420,7 @@ def match_products(competitor, kcd_products, include_appearance=False, strict_st
                     match["reasons"].append(f"版式不同：竞品{match['appearance']['orientation_competitor']} ↔ KCD{match['appearance']['orientation_kcd']}")
             match["score"] = round(max(0, min(100, match["score"])), 1)
             return match
-        with ThreadPoolExecutor(max_workers=5) as executor:
+        with ThreadPoolExecutor(max_workers=2) as executor:
             candidates = list(executor.map(add_appearance, candidates))
         candidates.sort(key=lambda item: (-item["score"], item["series"]["id"]))
         for match in candidates:
