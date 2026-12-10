@@ -1,0 +1,14 @@
+# 白名单模式：构建上下文只发送 competitor/ 与 assets/products/，
+# 排除根目录下的 exe、zip、站点备份等无关大文件，显著加快构建上下文传输。
+*
+!competitor/
+!competitor/**
+!assets/
+!assets/products/
+!assets/products/**
+
+# 再剔除临时与缓存文件
+**/__pycache__/**
+**/*.pyc
+competitor/server.out.log
+competitor/server.err.log

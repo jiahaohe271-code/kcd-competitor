@@ -1,0 +1,7049 @@
+{
+  "source": "KCD CATALOGUE-2026III / KCD website structured catalogue data",
+  "categories": [
+    {
+      "id": "solar-flood",
+      "name": "Solar Flood Light",
+      "img": "assets/products/TK-T1.png",
+      "blurb": "Off-grid flood lights with separate panel, LiFePO4 battery and remote control.",
+      "keypoints": "LiFePO4 battery · A+ solar panel · 50–400W",
+      "products": [
+        "TK-T1",
+        "TK20-H",
+        "TK09-H",
+        "TK01-H",
+        "TK-C5",
+        "TK-C3",
+        "TK-C1",
+        "TK-C2",
+        "TK20",
+        "TK10-B",
+        "TK-E",
+        "TK-EL",
+        "TK-LT01",
+        "TK-LT02",
+        "TK-N",
+        "TK03-P",
+        "TK08",
+        "TK02-H",
+        "TK-M"
+      ]
+    },
+    {
+      "id": "work-light",
+      "name": "Work Light",
+      "img": "assets/products/TG-E.png",
+      "blurb": "Rechargeable portable work lights with dimming modes and SOS flash.",
+      "keypoints": "Portable · dimming modes · SOS flash",
+      "products": [
+        "TG-E",
+        "TG01",
+        "TG05"
+      ]
+    },
+    {
+      "id": "solar-street",
+      "name": "Solar Street Light",
+      "img": "assets/products/TR-R1.png",
+      "blurb": "All-in-one and split solar street lights with motion sensors and MPPT control.",
+      "keypoints": "All-in-one & split · PIR sensor · up to 120W",
+      "products": [
+        "TR-R1",
+        "TR-R2",
+        "TR-TS03",
+        "TR-ES-H",
+        "TR-ES-M",
+        "TR-ES03",
+        "TR-VS",
+        "TR-ES02",
+        "TR-ES",
+        "TR-ES-P",
+        "TR-HS",
+        "TR-TS",
+        "TR-LS",
+        "TR-MS",
+        "TR-K1",
+        "TR-K3",
+        "TR-LT",
+        "TR10",
+        "TR86"
+      ]
+    },
+    {
+      "id": "flood-light",
+      "name": "Flood Light",
+      "img": "assets/products/IK06-EC.png",
+      "blurb": "Grid-tied LED flood lights for yards, facades and general outdoor area lighting.",
+      "keypoints": "Grid LED · IP rated · surge protection",
+      "products": [
+        "IK06-EC",
+        "BK06",
+        "BK10",
+        "IK10",
+        "BK05",
+        "IK05",
+        "EK05-ZS",
+        "EK05-ZC",
+        "EK05-ES",
+        "EK05-EC",
+        "EK05-E",
+        "IK03-EC",
+        "IK03-E2",
+        "EK02-2",
+        "EK05",
+        "EK06",
+        "GK-E",
+        "GK-P",
+        "AK02",
+        "EK03"
+      ]
+    },
+    {
+      "id": "street-light",
+      "name": "Street Light",
+      "img": "assets/products/RX-H03.png",
+      "blurb": "Grid-tied LED street lights with professional drivers and road optics.",
+      "keypoints": "Grid LED · professional driver · road optics",
+      "products": [
+        "RH02",
+        "RF",
+        "RC02",
+        "RL-G",
+        "RX02-B",
+        "RX-H03",
+        "RX-H02",
+        "RM",
+        "R180",
+        "RA",
+        "RE-M",
+        "RX-H",
+        "RH",
+        "RE-P",
+        "RL02"
+      ]
+    },
+    {
+      "id": "garden-light",
+      "name": "Garden Light",
+      "img": "assets/products/TT-D.png",
+      "blurb": "Solar garden and pathway lights with automatic activation at dusk.",
+      "keypoints": "Solar · automatic PIR · elegant design",
+      "products": [
+        "TT-D",
+        "TT-A",
+        "AT-A",
+        "TB02",
+        "TK13",
+        "TK-N3"
+      ]
+    },
+    {
+      "id": "high-bay",
+      "name": "High Bay Light",
+      "img": "assets/products/HB-H03.png",
+      "blurb": "High power technical chandeliers suitable for high ceilings are suitable for factories, warehouses, and other large-scale spaces.",
+      "keypoints": "Super slim design · wide beam · for warehouses",
+      "products": [
+        "HB-F1",
+        "HB-F2",
+        "HB-F3",
+        "HB-F5",
+        "HB-H03",
+        "HB-H02",
+        "HB-H",
+        "HE-H",
+        "HE-CC",
+        "HE-H02",
+        "HB03",
+        "HB03-2"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "TK-T1",
+      "category": "solar-flood",
+      "category_name": "Solar Flood Light",
+      "title": "TK-T1 Solar Flood Light",
+      "image": "assets/products/TK-T1.png",
+      "lead": "Off-grid solar flood light with a high-efficiency A+ panel, deep-cycle LiFePO4 battery and remote control, for yards, perimeters and public areas.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%, long service life."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high conversion efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "Remote & sensor",
+          "p": "Sleep mode and motion wake-up for longer backup."
+        },
+        {
+          "ic": "shield",
+          "h": "Weather sealed",
+          "p": "IP rated housing for outdoor installation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TK-T1 A 50W",
+          "3.2V 5AH",
+          "6V/8W",
+          "1000lm",
+          "500lm",
+          "227*197*56"
+        ],
+        [
+          "TK-T1 B 100W",
+          "3.2V 10AH",
+          "6V/12W",
+          "1800lm",
+          "1000lm",
+          "275*241*53"
+        ],
+        [
+          "TK-T1 C 150W",
+          "3.2V 15AH",
+          "6V/20W",
+          "2200lm",
+          "1200lm",
+          "310*274*53"
+        ],
+        [
+          "TK-T1 D 200W",
+          "3.2V 20AH",
+          "6V/25W",
+          "2800lm",
+          "1500lm",
+          "351*308*67"
+        ],
+        [
+          "TK-T1 E 300W",
+          "3.2V 28AH",
+          "6V/30W",
+          "3800lm",
+          "2300lm",
+          "397*346*68"
+        ]
+      ]
+    },
+    {
+      "id": "TK20-H",
+      "category": "solar-flood",
+      "category_name": "Solar Flood Light",
+      "title": "TK20-H Solar Flood Light",
+      "image": "assets/products/TK20-H.png",
+      "lead": "Off-grid solar flood light with a high-efficiency A+ panel, deep-cycle LiFePO4 battery and remote control, for yards, perimeters and public areas.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%, long service life."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high conversion efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "Remote & sensor",
+          "p": "Sleep mode and motion wake-up for longer backup."
+        },
+        {
+          "ic": "shield",
+          "h": "Weather sealed",
+          "p": "IP rated housing for outdoor installation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TK20-H A",
+          "5AH",
+          "6W",
+          "900lm",
+          "650lm",
+          "237*201*48"
+        ],
+        [
+          "TK20-H B",
+          "10AH",
+          "10W",
+          "1800lm",
+          "1000lm",
+          "267*232*49"
+        ],
+        [
+          "TK20-H C",
+          "15AH",
+          "15W",
+          "2500lm",
+          "2100lm",
+          "321*286*50"
+        ]
+      ]
+    },
+    {
+      "id": "TK09-H",
+      "category": "solar-flood",
+      "category_name": "Solar Flood Light",
+      "title": "TK09-H Solar Flood Light",
+      "image": "assets/products/TK09-H.png",
+      "lead": "Off-grid solar flood light with a high-efficiency A+ panel, deep-cycle LiFePO4 battery and remote control, for yards, perimeters and public areas.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%, long service life."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high conversion efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "Remote & sensor",
+          "p": "Sleep mode and motion wake-up for longer backup."
+        },
+        {
+          "ic": "shield",
+          "h": "Weather sealed",
+          "p": "IP rated housing for outdoor installation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TK09-H 50W",
+          "5AH",
+          "6V/6W",
+          "900lm",
+          "650lm",
+          "185*222*44"
+        ],
+        [
+          "TK09-H 100W",
+          "10AH",
+          "6V/10W",
+          "1800lm",
+          "1000lm",
+          "215*257*44"
+        ],
+        [
+          "TK09-H 200W",
+          "15AH",
+          "6V/15W",
+          "2500lm",
+          "2100lm",
+          "249*290*49"
+        ],
+        [
+          "TK09-H 300W",
+          "25AH",
+          "6V/25W",
+          "4000lm",
+          "3000lm",
+          "365*288*60"
+        ]
+      ]
+    },
+    {
+      "id": "TK01-H",
+      "category": "solar-flood",
+      "category_name": "Solar Flood Light",
+      "title": "TK01-H Solar Flood Light",
+      "image": "assets/products/TK01-H.png",
+      "lead": "Off-grid solar flood light with a high-efficiency A+ panel, deep-cycle LiFePO4 battery and remote control, for yards, perimeters and public areas.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%, long service life."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high conversion efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "Remote & sensor",
+          "p": "Sleep mode and motion wake-up for longer backup."
+        },
+        {
+          "ic": "shield",
+          "h": "Weather sealed",
+          "p": "IP rated housing for outdoor installation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TK01-H 60W",
+          "5AH",
+          "6V/6W",
+          "850lm",
+          "600lm",
+          "219*253*46"
+        ],
+        [
+          "TK01-H 100W",
+          "8AH",
+          "6V/10W",
+          "1200lm",
+          "1100lm",
+          "243*282*46"
+        ],
+        [
+          "TK01-H 150W",
+          "15AH",
+          "6V/15W",
+          "2200lm",
+          "1500lm",
+          "270*306*49"
+        ],
+        [
+          "TK01-H 200W",
+          "20AH",
+          "6V/20W",
+          "3000lm",
+          "2200lm",
+          "315*358*50"
+        ]
+      ]
+    },
+    {
+      "id": "TK-C5",
+      "category": "solar-flood",
+      "category_name": "Solar Flood Light",
+      "title": "TK-C5 Solar Flood Light",
+      "image": "assets/products/TK-C5.png",
+      "lead": "Off-grid solar flood light with a high-efficiency A+ panel, deep-cycle LiFePO4 battery and remote control, for yards, perimeters and public areas.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%, long service life."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high conversion efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "Remote & sensor",
+          "p": "Sleep mode and motion wake-up for longer backup."
+        },
+        {
+          "ic": "shield",
+          "h": "Weather sealed",
+          "p": "IP rated housing for outdoor installation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TK-C5 A",
+          "3.2V 5AH",
+          "6W",
+          "1000lm",
+          "500lm",
+          "221*166*55"
+        ],
+        [
+          "TK-C5 B",
+          "3.2V 10AH",
+          "12W",
+          "1800lm",
+          "1000lm",
+          "261*196*62"
+        ],
+        [
+          "TK-C5 C",
+          "3.2V 15AH",
+          "20W",
+          "2200lm",
+          "1200lm",
+          "292*226*70"
+        ],
+        [
+          "TK-C5 D",
+          "3.2V 20AH",
+          "25W",
+          "2800lm",
+          "1500lm",
+          "332*266*74"
+        ]
+      ]
+    },
+    {
+      "id": "TK-C3",
+      "category": "solar-flood",
+      "category_name": "Solar Flood Light",
+      "title": "TK-C3 Solar Flood Light",
+      "image": "assets/products/TK-C3.png",
+      "lead": "Off-grid solar flood light with a high-efficiency A+ panel, deep-cycle LiFePO4 battery and remote control, for yards, perimeters and public areas.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%, long service life."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high conversion efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "Remote & sensor",
+          "p": "Sleep mode and motion wake-up for longer backup."
+        },
+        {
+          "ic": "shield",
+          "h": "Weather sealed",
+          "p": "IP rated housing for outdoor installation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TK-C3 A 50W",
+          "3.2V 5AH",
+          "6W",
+          "1000lm",
+          "500lm",
+          "179*151*44"
+        ],
+        [
+          "TK-C3 B 100W",
+          "3.2V 8AH",
+          "10W",
+          "1600lm",
+          "800lm",
+          "234*188*52"
+        ],
+        [
+          "TK-C3 C 150W",
+          "3.2V 15AH",
+          "20W",
+          "1800lm",
+          "1000lm",
+          "262*204*52"
+        ],
+        [
+          "TK-C3 D 200W",
+          "3.2V 20AH",
+          "25W",
+          "2200lm",
+          "1200lm",
+          "291*233*52"
+        ],
+        [
+          "TK-C3 E 300W",
+          "3.2V 30AH",
+          "30W",
+          "2800lm",
+          "1500lm",
+          "341*264*52"
+        ]
+      ]
+    },
+    {
+      "id": "TK-C1",
+      "category": "solar-flood",
+      "category_name": "Solar Flood Light",
+      "title": "TK-C1 Solar Flood Light",
+      "image": "assets/products/TK-C1.png",
+      "lead": "Off-grid solar flood light with a high-efficiency A+ panel, deep-cycle LiFePO4 battery and remote control, for yards, perimeters and public areas.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%, long service life."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high conversion efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "Remote & sensor",
+          "p": "Sleep mode and motion wake-up for longer backup."
+        },
+        {
+          "ic": "shield",
+          "h": "Weather sealed",
+          "p": "IP rated housing for outdoor installation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TK-C1 A",
+          "5AH/8AH",
+          "6V/10W",
+          "1200lm",
+          "900lm",
+          "241*192*50"
+        ],
+        [
+          "TK-C1 B",
+          "10AH/15AH",
+          "6V/20W",
+          "2200lm",
+          "1300lm",
+          "308*224*50"
+        ],
+        [
+          "TK-C1 C",
+          "15AH/20AH",
+          "6V/30W",
+          "3700lm",
+          "2200lm",
+          "361*252*50"
+        ],
+        [
+          "TK-C1 D",
+          "25AH/30AH",
+          "6V/35W",
+          "4500lm",
+          "2700lm",
+          "390*258*50"
+        ]
+      ]
+    },
+    {
+      "id": "TK-C2",
+      "category": "solar-flood",
+      "category_name": "Solar Flood Light",
+      "title": "TK-C2 Solar Flood Light",
+      "image": "assets/products/TK-C2.png",
+      "lead": "Off-grid solar flood light with a high-efficiency A+ panel, deep-cycle LiFePO4 battery and remote control, for yards, perimeters and public areas.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%, long service life."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high conversion efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "Remote & sensor",
+          "p": "Sleep mode and motion wake-up for longer backup."
+        },
+        {
+          "ic": "shield",
+          "h": "Weather sealed",
+          "p": "IP rated housing for outdoor installation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TK-C2 A",
+          "5AH/8AH",
+          "6V/10W",
+          "1200lm",
+          "900lm",
+          "241*192*50"
+        ],
+        [
+          "TK-C2 B",
+          "10AH/15AH",
+          "6V/20W",
+          "2200lm",
+          "1300lm",
+          "308*224*50"
+        ],
+        [
+          "TK-C2 C",
+          "15AH/20AH",
+          "6V/30W",
+          "3700lm",
+          "2200lm",
+          "361*252*50"
+        ],
+        [
+          "TK-C2 D",
+          "25AH/30AH",
+          "6V/35W",
+          "4500lm",
+          "2700lm",
+          "390*258*50"
+        ]
+      ]
+    },
+    {
+      "id": "TK20",
+      "category": "solar-flood",
+      "category_name": "Solar Flood Light",
+      "title": "TK20 Solar Flood Light",
+      "image": "assets/products/TK20.png",
+      "lead": "Off-grid solar flood light with a high-efficiency A+ panel, deep-cycle LiFePO4 battery and remote control, for yards, perimeters and public areas.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%, long service life."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high conversion efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "Remote & sensor",
+          "p": "Sleep mode and motion wake-up for longer backup."
+        },
+        {
+          "ic": "shield",
+          "h": "Weather sealed",
+          "p": "IP rated housing for outdoor installation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TK20-A-50W",
+          "4AH",
+          "6W",
+          "850lm",
+          "600lm",
+          "173*149*36"
+        ],
+        [
+          "TK20-B-80W",
+          "5AH",
+          "8W",
+          "1200lm",
+          "900lm",
+          "198*170*42"
+        ],
+        [
+          "TK20-C-120W",
+          "10AH",
+          "12W",
+          "1500lm",
+          "950lm",
+          "237.4*200.7*45"
+        ],
+        [
+          "TK20-D-150W",
+          "15AH",
+          "20W",
+          "1800lm",
+          "1000lm",
+          "267.4*231.7*45"
+        ],
+        [
+          "TK20-E-200W",
+          "20AH",
+          "25W",
+          "2200lm",
+          "1300lm",
+          "321.4*286.8*46"
+        ],
+        [
+          "TK20-F-300W",
+          "30AH",
+          "35W",
+          "3000lm",
+          "1800lm",
+          "386.4*331.2*46"
+        ],
+        [
+          "TK20-F-400W",
+          "40AH",
+          "40W",
+          "3700lm",
+          "2200lm",
+          "386.4*331.2*46"
+        ]
+      ]
+    },
+    {
+      "id": "TK10-B",
+      "category": "solar-flood",
+      "category_name": "Solar Flood Light",
+      "title": "TK10-B Solar Flood Light",
+      "image": "assets/products/TK10-B.png",
+      "lead": "Off-grid solar flood light with a high-efficiency A+ panel, deep-cycle LiFePO4 battery and remote control, for yards, perimeters and public areas.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%, long service life."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high conversion efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "Remote & sensor",
+          "p": "Sleep mode and motion wake-up for longer backup."
+        },
+        {
+          "ic": "shield",
+          "h": "Weather sealed",
+          "p": "IP rated housing for outdoor installation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TK10-B 150W",
+          "12AH",
+          "15W",
+          "1800lm",
+          "1000lm",
+          "295*252*67"
+        ],
+        [
+          "TK10-B 200W",
+          "15AH",
+          "20W",
+          "2200lm",
+          "1300lm",
+          "295*252*67"
+        ]
+      ]
+    },
+    {
+      "id": "TK-E",
+      "category": "solar-flood",
+      "category_name": "Solar Flood Light",
+      "title": "TK-E Solar Flood Light",
+      "image": "assets/products/TK-E.png",
+      "lead": "Off-grid solar flood light with a high-efficiency A+ panel, deep-cycle LiFePO4 battery and remote control, for yards, perimeters and public areas.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%, long service life."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high conversion efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "Remote & sensor",
+          "p": "Sleep mode and motion wake-up for longer backup."
+        },
+        {
+          "ic": "shield",
+          "h": "Weather sealed",
+          "p": "IP rated housing for outdoor installation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TK-E 50W",
+          "5AH",
+          "6V/6W",
+          "750lm",
+          "450lm",
+          "176.4*211*42.8"
+        ],
+        [
+          "TK-E 100W",
+          "8AH",
+          "6V/10W",
+          "1200lm",
+          "720lm",
+          "211*271*42.8"
+        ],
+        [
+          "TK-E 200W",
+          "15AH",
+          "6V/20W",
+          "2200lm",
+          "1300lm",
+          "284*352*43"
+        ],
+        [
+          "TK-E 300W",
+          "20AH",
+          "6V/25W",
+          "3000lm",
+          "1800lm",
+          "284*352*43"
+        ],
+        [
+          "TK-E 400W",
+          "30AH",
+          "6V/35W",
+          "4500lm",
+          "2700lm",
+          "319*39.6*63.5"
+        ],
+        [
+          "TK-E 500W",
+          "40AH",
+          "6V/50W",
+          "6000lm",
+          "3600lm",
+          "319*39.6*63.5"
+        ]
+      ]
+    },
+    {
+      "id": "TK-EL",
+      "category": "solar-flood",
+      "category_name": "Solar Flood Light",
+      "title": "TK-EL Solar Flood Light",
+      "image": "assets/products/TK-EL.png",
+      "lead": "Off-grid solar flood light with a high-efficiency A+ panel, deep-cycle LiFePO4 battery and remote control, for yards, perimeters and public areas.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%, long service life."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high conversion efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "Remote & sensor",
+          "p": "Sleep mode and motion wake-up for longer backup."
+        },
+        {
+          "ic": "shield",
+          "h": "Weather sealed",
+          "p": "IP rated housing for outdoor installation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TK-EL-A",
+          "5AH",
+          "6V/6W",
+          "750lm",
+          "450lm",
+          "213.4*256.3*45.3"
+        ],
+        [
+          "TK-EL-B",
+          "8AH",
+          "6V/10W",
+          "1200lm",
+          "720lm",
+          "246*293.2*47.7"
+        ],
+        [
+          "TK-EL-C",
+          "15AH",
+          "6V/20W",
+          "2200lm",
+          "1300lm",
+          "271.5*327.2*48.1"
+        ]
+      ]
+    },
+    {
+      "id": "TK-LT01",
+      "category": "solar-flood",
+      "category_name": "Solar Flood Light",
+      "title": "TK-LT01 Solar Flood Light",
+      "image": "assets/products/TK-LT01.png",
+      "lead": "Off-grid solar flood light with a high-efficiency A+ panel, deep-cycle LiFePO4 battery and remote control, for yards, perimeters and public areas.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%, long service life."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high conversion efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "Remote & sensor",
+          "p": "Sleep mode and motion wake-up for longer backup."
+        },
+        {
+          "ic": "shield",
+          "h": "Weather sealed",
+          "p": "IP rated housing for outdoor installation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TK-LT01 50",
+          "5AH",
+          "6V/8W",
+          "850lm",
+          "600lm",
+          "243.1*226.3*70.1"
+        ],
+        [
+          "TK-LT01 100",
+          "8AH",
+          "6V/10W",
+          "1200lm",
+          "900lm",
+          "284.1*269*76"
+        ],
+        [
+          "TK-LT01 200",
+          "12AH",
+          "6V/12W",
+          "2200lm",
+          "1300lm",
+          "338.2*318.7*85"
+        ],
+        [
+          "TK-LT01 300",
+          "20AH",
+          "6V/25W",
+          "3000lm",
+          "1800lm",
+          "370.2*353.2*87.8"
+        ],
+        [
+          "TK-LT01 500",
+          "25AH",
+          "6V/30W",
+          "3700lm",
+          "2200lm",
+          "370.2*353.2*87.8"
+        ],
+        [
+          "TK-LT01 500",
+          "30AH",
+          "6V/35W",
+          "4500lm",
+          "2700lm",
+          "370.2*353.2*87.8"
+        ]
+      ]
+    },
+    {
+      "id": "TK-LT02",
+      "category": "solar-flood",
+      "category_name": "Solar Flood Light",
+      "title": "TK-LT02 Solar Flood Light",
+      "image": "assets/products/TK-LT02.png",
+      "lead": "Off-grid solar flood light with a high-efficiency A+ panel, deep-cycle LiFePO4 battery and remote control, for yards, perimeters and public areas.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%, long service life."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high conversion efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "Remote & sensor",
+          "p": "Sleep mode and motion wake-up for longer backup."
+        },
+        {
+          "ic": "shield",
+          "h": "Weather sealed",
+          "p": "IP rated housing for outdoor installation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TK-LT02 B",
+          "5AH",
+          "6V/8W",
+          "850lm",
+          "600lm",
+          "266.3*220.5*68"
+        ],
+        [
+          "TK-LT02 C",
+          "8AH",
+          "6V/10W",
+          "1200lm",
+          "900lm",
+          "299.8*262.7*72.5"
+        ],
+        [
+          "TK-LT02 D",
+          "12AH",
+          "6V/12W",
+          "2200lm",
+          "1300lm",
+          "340.4*290.4*72.5"
+        ],
+        [
+          "TK-LT02 E",
+          "20AH",
+          "6V/25W",
+          "5350lm",
+          "2550lm",
+          "373.4*333.4*73.5"
+        ],
+        [
+          "TK-LT02 E",
+          "30AH",
+          "6V/35W",
+          "4500lm",
+          "2700lm",
+          "373.4*333.4*73.5"
+        ]
+      ]
+    },
+    {
+      "id": "TK-N",
+      "category": "solar-flood",
+      "category_name": "Solar Flood Light",
+      "title": "TK-N Solar Flood Light",
+      "image": "assets/products/TK-N.png",
+      "lead": "Off-grid solar flood light with a high-efficiency A+ panel, deep-cycle LiFePO4 battery and remote control, for yards, perimeters and public areas.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%, long service life."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high conversion efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "Remote & sensor",
+          "p": "Sleep mode and motion wake-up for longer backup."
+        },
+        {
+          "ic": "shield",
+          "h": "Weather sealed",
+          "p": "IP rated housing for outdoor installation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TK-N A",
+          "3.2V 4AH",
+          "8W",
+          "1400lm",
+          "450lm",
+          "152.8*141.2*38.3"
+        ],
+        [
+          "TK-N B",
+          "3.2V 8AH",
+          "10W",
+          "2800lm",
+          "900lm",
+          "199.2*190.8*45.3"
+        ],
+        [
+          "TK-N B",
+          "3.2V 12AH",
+          "12W",
+          "4200lm",
+          "1350lm",
+          "199.2*190.8*45.3"
+        ],
+        [
+          "TK-N C",
+          "3.2V 15AH",
+          "25W",
+          "5200lm",
+          "1800lm",
+          "228.5*216.2*45.3"
+        ],
+        [
+          "TK-N D",
+          "3.2V 20AH",
+          "35W",
+          "6800lm",
+          "2500lm",
+          "274.8*146.2*47"
+        ],
+        [
+          "TK-N D",
+          "3.2V 40AH",
+          "40W",
+          "8000lm",
+          "2950lm",
+          "274.8*146.2*47"
+        ],
+        [
+          "TK-N D",
+          "3.2V 60AH",
+          "45W",
+          "9200lm",
+          "3400lm",
+          "274.8*146.2*47"
+        ]
+      ]
+    },
+    {
+      "id": "TK03-P",
+      "category": "solar-flood",
+      "category_name": "Solar Flood Light",
+      "title": "TK03-P Solar Flood Light",
+      "image": "assets/products/TK03-P.png",
+      "lead": "Off-grid solar flood light with a high-efficiency A+ panel, deep-cycle LiFePO4 battery and remote control, for yards, perimeters and public areas.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%, long service life."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high conversion efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "Remote & sensor",
+          "p": "Sleep mode and motion wake-up for longer backup."
+        },
+        {
+          "ic": "shield",
+          "h": "Weather sealed",
+          "p": "IP rated housing for outdoor installation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TK03-P 100W",
+          "10AH",
+          "6V/10W",
+          "1980lm",
+          "1320lm",
+          "290*211.2*44.4"
+        ],
+        [
+          "TK03-P 150W",
+          "16AH",
+          "6V/15W",
+          "3500lm",
+          "1800lm",
+          "348*256*44.4"
+        ],
+        [
+          "TK03-P 200W",
+          "30AH",
+          "6V/20W",
+          "5200lm",
+          "3950lm",
+          "401.2*280*44.4"
+        ]
+      ]
+    },
+    {
+      "id": "TK08",
+      "category": "solar-flood",
+      "category_name": "Solar Flood Light",
+      "title": "TK08 Solar Flood Light",
+      "image": "assets/products/TK08.png",
+      "lead": "Off-grid solar flood light with a high-efficiency A+ panel, deep-cycle LiFePO4 battery and remote control, for yards, perimeters and public areas.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%, long service life."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high conversion efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "Remote & sensor",
+          "p": "Sleep mode and motion wake-up for longer backup."
+        },
+        {
+          "ic": "shield",
+          "h": "Weather sealed",
+          "p": "IP rated housing for outdoor installation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TK08-50W",
+          "5AH",
+          "6V/6W",
+          "1200lm",
+          "880lm",
+          "176.8*122*26.3"
+        ],
+        [
+          "TK08-100W",
+          "10AH",
+          "6V/10W",
+          "1980lm",
+          "1320lm",
+          "222*160*26.6"
+        ],
+        [
+          "TK08-150W",
+          "20AH",
+          "6V/20W",
+          "3500lm",
+          "2600lm",
+          "288.4*164.9*33"
+        ],
+        [
+          "TK08-200W",
+          "30AH",
+          "6V/30W",
+          "5200lm",
+          "3950lm",
+          "353.7*249*37.8"
+        ]
+      ]
+    },
+    {
+      "id": "TK02-H",
+      "category": "solar-flood",
+      "category_name": "Solar Flood Light",
+      "title": "TK02-H Solar Flood Light",
+      "image": "assets/products/TK02-H.png",
+      "lead": "Off-grid solar flood light with a high-efficiency A+ panel, deep-cycle LiFePO4 battery and remote control, for yards, perimeters and public areas.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%, long service life."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high conversion efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "Remote & sensor",
+          "p": "Sleep mode and motion wake-up for longer backup."
+        },
+        {
+          "ic": "shield",
+          "h": "Weather sealed",
+          "p": "IP rated housing for outdoor installation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TK02-H 100",
+          "10AH",
+          "6V/12W",
+          "2150lm",
+          "1450lm",
+          "209.9*248.9*41.6"
+        ],
+        [
+          "TK02-H 200",
+          "20AH",
+          "6V/25W",
+          "4200lm",
+          "2950lm",
+          "247.7*306.9*45.1"
+        ],
+        [
+          "TK02-H 300",
+          "30AH",
+          "6V/35W",
+          "6350lm",
+          "3550lm",
+          "291.7*347.3*45.3"
+        ]
+      ]
+    },
+    {
+      "id": "TK-M",
+      "category": "solar-flood",
+      "category_name": "Solar Flood Light",
+      "title": "TK-M Solar Flood Light",
+      "image": "assets/products/TK-M.png",
+      "lead": "Off-grid solar flood light with a high-efficiency A+ panel, deep-cycle LiFePO4 battery and remote control, for yards, perimeters and public areas.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%, long service life."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high conversion efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "Remote & sensor",
+          "p": "Sleep mode and motion wake-up for longer backup."
+        },
+        {
+          "ic": "shield",
+          "h": "Weather sealed",
+          "p": "IP rated housing for outdoor installation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TK-M0",
+          "2.5AH",
+          "6V/4W",
+          "450lm",
+          "220lm",
+          "172*145*37"
+        ],
+        [
+          "TK-M1",
+          "5AH",
+          "6V/8W",
+          "850lm",
+          "600lm",
+          "193*170*46"
+        ],
+        [
+          "TK-M2",
+          "8AH",
+          "6V/10W",
+          "1200lm",
+          "900lm",
+          "227*195*46"
+        ],
+        [
+          "TK-M3",
+          "12AH",
+          "6V/12W",
+          "2200lm",
+          "1300lm",
+          "280*241*46"
+        ],
+        [
+          "TK-M4",
+          "20AH",
+          "6V/25W",
+          "5350lm",
+          "2550lm",
+          "329*287*55"
+        ]
+      ]
+    },
+    {
+      "id": "TG-E",
+      "category": "work-light",
+      "category_name": "Work Light",
+      "title": "TG-E Work Light",
+      "image": "assets/products/TG-E.png",
+      "lead": "Rechargeable portable work light with four dimming modes, a rugged frame and a Type-C charging port, for job sites, camping and emergencies.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "Dimming modes",
+          "p": "Low, medium, high and SOS flash."
+        },
+        {
+          "ic": "battery",
+          "h": "Rechargeable",
+          "p": "Built-in battery for cordless use."
+        },
+        {
+          "ic": "wrench",
+          "h": "Portable frame",
+          "p": "Rugged handle and stand design."
+        },
+        {
+          "ic": "shield",
+          "h": "Job-site ready",
+          "p": "Shock and weather resistant."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Luminous",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TG-E 30W",
+          "4AH",
+          "900lm",
+          "225*281*56"
+        ],
+        [
+          "TG-E 50W",
+          "8AH",
+          "1700lm",
+          "253*326*60"
+        ],
+        [
+          "TG-E 100W",
+          "16AH",
+          "2500lm",
+          "301*384*56"
+        ]
+      ]
+    },
+    {
+      "id": "TG01",
+      "category": "work-light",
+      "category_name": "Work Light",
+      "title": "TG01 Work Light",
+      "image": "assets/products/TG01.png",
+      "lead": "Rechargeable portable work light with four dimming modes, a rugged frame and a USB charging port, for job sites, camping and emergencies.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "Dimming modes",
+          "p": "Low, medium, high and SOS flash."
+        },
+        {
+          "ic": "battery",
+          "h": "Rechargeable",
+          "p": "Built-in battery for cordless use."
+        },
+        {
+          "ic": "wrench",
+          "h": "Portable frame",
+          "p": "Rugged handle and stand design."
+        },
+        {
+          "ic": "shield",
+          "h": "Job-site ready",
+          "p": "Shock and weather resistant."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Luminous",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TG01 30W",
+          "5AH",
+          "800lm",
+          "217.5*280*56.6"
+        ],
+        [
+          "TG01 50W",
+          "10AH",
+          "1600lm",
+          "244.5*324*59.4"
+        ],
+        [
+          "TG01 100W",
+          "15AH",
+          "2400lm",
+          "292*382*58.6"
+        ]
+      ]
+    },
+    {
+      "id": "TG05",
+      "category": "work-light",
+      "category_name": "Work Light",
+      "title": "TG05 Work Light",
+      "image": "assets/products/TG05.png",
+      "lead": "Rechargeable portable work light with multiple dimming modes and a rugged frame, for job sites, camping and emergencies.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "Dimming modes",
+          "p": "Low, medium, high and SOS flash."
+        },
+        {
+          "ic": "battery",
+          "h": "Rechargeable",
+          "p": "Built-in battery for cordless use."
+        },
+        {
+          "ic": "wrench",
+          "h": "Portable frame",
+          "p": "Rugged handle and stand design."
+        },
+        {
+          "ic": "shield",
+          "h": "Job-site ready",
+          "p": "Shock and weather resistant."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Luminous",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TG05 30W",
+          "5AH",
+          "800lm",
+          "225*281*56"
+        ],
+        [
+          "TG05 50W",
+          "10AH",
+          "1600lm",
+          "253*326*60"
+        ],
+        [
+          "TG05 100W",
+          "15AH",
+          "2400lm",
+          "301*384*56"
+        ]
+      ]
+    },
+    {
+      "id": "TR-R1",
+      "category": "solar-street",
+      "category_name": "Solar Street Light",
+      "title": "TR-R1 Solar Street Light",
+      "image": "assets/products/TR-R1.png",
+      "lead": "High-lumen LED solar street light with a LiFePO4 battery, A+ solar panel and PIR motion sensor in a durable ABS housing, built for reliable road and community lighting.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "PIR sensor",
+          "p": "People bright, empty dims to save power."
+        },
+        {
+          "ic": "shield",
+          "h": "IP65 rated",
+          "p": "All-weather outdoor housing."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TR-R1 1",
+          "3AH",
+          "4W",
+          "600lm",
+          "300lm",
+          "256*146*62"
+        ],
+        [
+          "TR-R1 2",
+          "6AH",
+          "8W",
+          "1000lm",
+          "500lm",
+          "303*193*78"
+        ],
+        [
+          "TR-R1 3",
+          "10AH",
+          "12W",
+          "1800lm",
+          "900lm",
+          "435*218*81"
+        ],
+        [
+          "TR-R1 4",
+          "15AH",
+          "16.5W",
+          "2600lm",
+          "1300lm",
+          "503*243*81"
+        ],
+        [
+          "TR-R1 5",
+          "20AH",
+          "22W",
+          "3400lm",
+          "1700lm",
+          "613*258*82"
+        ]
+      ]
+    },
+    {
+      "id": "TR-R2",
+      "category": "solar-street",
+      "category_name": "Solar Street Light",
+      "title": "TR-R2 Solar Street Light",
+      "image": "assets/products/TR-R2.png",
+      "lead": "High-lumen LED solar street light with a LiFePO4 battery, A+ solar panel and selectable 3-CCT output in a durable ABS housing, built for reliable road and community lighting.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "PIR sensor",
+          "p": "People bright, empty dims to save power."
+        },
+        {
+          "ic": "shield",
+          "h": "IP65 rated",
+          "p": "All-weather outdoor housing."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TR-R2 1",
+          "3AH",
+          "4W",
+          "600lm",
+          "300lm",
+          "Developing"
+        ],
+        [
+          "TR-R2 2",
+          "6AH",
+          "8W",
+          "1000lm",
+          "500lm",
+          "Developing"
+        ],
+        [
+          "TR-R2 3",
+          "10AH",
+          "12W",
+          "1800lm",
+          "900lm",
+          "Developing"
+        ],
+        [
+          "TR-R2 4",
+          "15AH",
+          "16.5W",
+          "2600lm",
+          "1300lm",
+          "Developing"
+        ],
+        [
+          "TR-R2 5",
+          "20AH",
+          "22W",
+          "3400lm",
+          "1700lm",
+          "Developing"
+        ]
+      ]
+    },
+    {
+      "id": "TR-TS03",
+      "category": "solar-street",
+      "category_name": "Solar Street Light",
+      "title": "TR-TS03 Solar Street Light",
+      "image": "assets/products/TR-TS03.png",
+      "lead": "High-lumen LED solar street light with a LiFePO4 battery and monocrystalline panel in a rugged metal housing, engineered for high-power road and community lighting.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "PIR sensor",
+          "p": "People bright, empty dims to save power."
+        },
+        {
+          "ic": "shield",
+          "h": "IP65 rated",
+          "p": "All-weather outdoor housing."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "Lumen",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TR-TS03-15W",
+          "15AH",
+          "15W",
+          "2550lm",
+          "475*237*80"
+        ],
+        [
+          "TR-TS03-20W",
+          "20AH",
+          "20W",
+          "3400lm",
+          "430*308*63"
+        ],
+        [
+          "TR-TS03-30W",
+          "30AH",
+          "30W",
+          "5100lm",
+          "551*308*70"
+        ],
+        [
+          "TR-TS03-40W",
+          "45AH",
+          "40W",
+          "7650lm",
+          "551*308*70"
+        ],
+        [
+          "TR-TS03-60W",
+          "60AH",
+          "60W",
+          "10200lm",
+          "608*395*80"
+        ],
+        [
+          "TR-TS03-80W",
+          "78AH",
+          "80W",
+          "13260lm",
+          "608*395*80"
+        ],
+        [
+          "TR-TS03-100W",
+          "96AH",
+          "100W",
+          "16320lm",
+          "790*395*83"
+        ],
+        [
+          "TR-TS03-120W",
+          "120AH",
+          "120W",
+          "20400lm",
+          "790*395*83"
+        ]
+      ]
+    },
+    {
+      "id": "TR-ES-H",
+      "category": "solar-street",
+      "category_name": "Solar Street Light",
+      "title": "TR-ES-H Solar Street Light",
+      "image": "assets/products/TR-ES-H.png",
+      "lead": "High-lumen LED solar street light with a LiFePO4 battery, A+ solar panel and PIR motion sensor in a durable ABS housing, built for reliable road and community lighting.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "PIR sensor",
+          "p": "People bright, empty dims to save power."
+        },
+        {
+          "ic": "shield",
+          "h": "IP65 rated",
+          "p": "All-weather outdoor housing."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TR-ES-H 200W",
+          "3.2V 5AH",
+          "6W",
+          "1100lm",
+          "650lm",
+          "405*238*67"
+        ],
+        [
+          "TR-ES-H 300W",
+          "3.2V 10AH",
+          "12W",
+          "2200lm",
+          "1350lm",
+          "504*239*68"
+        ],
+        [
+          "TR-ES-H 400W",
+          "3.2V 15AH",
+          "16W",
+          "3300lm",
+          "2000lm",
+          "604*239*68"
+        ],
+        [
+          "TR-ES-H 500W",
+          "3.2V 20AH",
+          "20W",
+          "4400lm",
+          "2600lm",
+          "714*239*68"
+        ]
+      ]
+    },
+    {
+      "id": "TR-ES-M",
+      "category": "solar-street",
+      "category_name": "Solar Street Light",
+      "title": "TR-ES-M Solar Street Light",
+      "image": "assets/products/TR-ES-M.png",
+      "lead": "High-lumen LED solar street light with a LiFePO4 battery and monocrystalline A+ panel in a durable ABS housing, built for reliable road and community lighting.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "PIR sensor",
+          "p": "People bright, empty dims to save power."
+        },
+        {
+          "ic": "shield",
+          "h": "IP65 rated",
+          "p": "All-weather outdoor housing."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TR-ES-M 2",
+          "3.2V 5AH",
+          "6W",
+          "1100lm",
+          "650lm",
+          "403*237*66"
+        ],
+        [
+          "TR-ES-M 3",
+          "3.2V 10AH",
+          "12W",
+          "2200lm",
+          "1350lm",
+          "502*237*66"
+        ],
+        [
+          "TR-ES-M 4",
+          "3.2V 15AH",
+          "16W",
+          "3300lm",
+          "2000lm",
+          "602*237*66"
+        ],
+        [
+          "TR-ES-M 5",
+          "3.2V 20AH",
+          "20W",
+          "4400lm",
+          "2600lm",
+          "715*237*77"
+        ]
+      ]
+    },
+    {
+      "id": "TR-ES03",
+      "category": "solar-street",
+      "category_name": "Solar Street Light",
+      "title": "TR-ES03 Solar Street Light",
+      "image": "assets/products/TR-ES03.png",
+      "lead": "High-lumen LED solar street light with a LiFePO4 battery and monocrystalline A+ panel in a durable ABS housing, built for reliable road and community lighting.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "PIR sensor",
+          "p": "People bright, empty dims to save power."
+        },
+        {
+          "ic": "shield",
+          "h": "IP65 rated",
+          "p": "All-weather outdoor housing."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TR-ES03-2",
+          "3.2V 5AH",
+          "6V/6W",
+          "1100lm",
+          "650lm",
+          "237*400*67"
+        ],
+        [
+          "TR-ES03-3",
+          "3.2V 8AH",
+          "6V/10W",
+          "2200lm",
+          "1350lm",
+          "237*498*68"
+        ],
+        [
+          "TR-ES03-4",
+          "3.2V 12AH",
+          "6V/15W",
+          "3300lm",
+          "2000lm",
+          "237*598*69"
+        ],
+        [
+          "TR-ES03-5",
+          "3.2V 18AH",
+          "6V/20W",
+          "4400lm",
+          "2600lm",
+          "237*696*69"
+        ]
+      ]
+    },
+    {
+      "id": "TR-VS",
+      "category": "solar-street",
+      "category_name": "Solar Street Light",
+      "title": "TR-VS Solar Street Light",
+      "image": "assets/products/TR-VS.png",
+      "lead": "High-lumen LED solar street light with a LiFePO4 battery and A+ solar panel in a corrosion-resistant aluminum housing, engineered for high-power road and community lighting.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "PIR sensor",
+          "p": "People bright, empty dims to save power."
+        },
+        {
+          "ic": "shield",
+          "h": "IP65 rated",
+          "p": "All-weather outdoor housing."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TR-VS 300",
+          "24AH",
+          "18V/75W",
+          "10000lm",
+          "8000lm",
+          "1255x416x135"
+        ],
+        [
+          "TR-VS 400",
+          "30AH",
+          "18V/100W",
+          "12000lm",
+          "10000lm",
+          "1420x416x135"
+        ],
+        [
+          "TR-VS 500",
+          "36AH",
+          "18V/120W",
+          "14000lm",
+          "12000lm",
+          "1727x416x135"
+        ],
+        [
+          "TR-VS 600",
+          "70AH",
+          "18V/150W",
+          "16800lm",
+          "15000lm",
+          "1727x416x135"
+        ]
+      ]
+    },
+    {
+      "id": "TR-ES02",
+      "category": "solar-street",
+      "category_name": "Solar Street Light",
+      "title": "TR-ES02 Solar Street Light",
+      "image": "assets/products/TR-ES02.png",
+      "lead": "High-lumen LED solar street light with a LiFePO4 battery, A+ solar panel and PIR motion sensor in a durable ABS housing, built for reliable road and community lighting.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "PIR sensor",
+          "p": "People bright, empty dims to save power."
+        },
+        {
+          "ic": "shield",
+          "h": "IP65 rated",
+          "p": "All-weather outdoor housing."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TR-ES02-1",
+          "3.2V 4AH",
+          "6V/5W",
+          "900lm",
+          "520lm",
+          "236.7*399.4*68.8"
+        ],
+        [
+          "TR-ES02-2",
+          "3.2V 5AH",
+          "6V/6W",
+          "1100lm",
+          "650lm",
+          "236.7*399.4*68.8"
+        ],
+        [
+          "TR-ES02-3",
+          "3.2V 8AH",
+          "6V/10W",
+          "2200lm",
+          "1350lm",
+          "497.5*236.7*68.8"
+        ],
+        [
+          "TR-ES02-4",
+          "3.2V 12AH",
+          "6V/15W",
+          "3300lm",
+          "2000lm",
+          "597.9*236.7*69.9"
+        ],
+        [
+          "TR-ES02-5",
+          "3.2V 18AH",
+          "6V/20W",
+          "4400lm",
+          "2600lm",
+          "236.7*695.4*70.2"
+        ]
+      ]
+    },
+    {
+      "id": "TR-ES",
+      "category": "solar-street",
+      "category_name": "Solar Street Light",
+      "title": "TR-ES Solar Street Light",
+      "image": "assets/products/TR-ES.png",
+      "lead": "High-lumen LED solar street light with a LiFePO4 battery and A+ solar panel in a durable ABS housing, built for reliable road and community lighting.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "PIR sensor",
+          "p": "People bright, empty dims to save power."
+        },
+        {
+          "ic": "shield",
+          "h": "IP65 rated",
+          "p": "All-weather outdoor housing."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TR-ES-P 1",
+          "3.2V 4AH",
+          "6V/5W",
+          "900lm",
+          "520lm",
+          "205.9*289*44.3"
+        ],
+        [
+          "TR-ES-P 2",
+          "3.2V 5AH",
+          "6V/6W",
+          "1100lm",
+          "650lm",
+          "236.7*426*45.3"
+        ],
+        [
+          "TR-ES-P 3",
+          "3.2V 8AH",
+          "6V/12W",
+          "2200lm",
+          "1350lm",
+          "236.7*502*45.3"
+        ],
+        [
+          "TR-ES-P 4",
+          "3.2V 12AH",
+          "6V/16W",
+          "3300lm",
+          "2000lm",
+          "236.6*641*45.3"
+        ],
+        [
+          "TR-ES-P 5",
+          "3.2V 18AH",
+          "6V/20W",
+          "4700lm",
+          "2650lm",
+          "236.6*732*45.3"
+        ],
+        [
+          "TR-ES 5",
+          "3.2V 18AH",
+          "6V/20W",
+          "4400lm",
+          "2600lm",
+          "237*714*44"
+        ]
+      ]
+    },
+    {
+      "id": "TR-ES-P",
+      "category": "solar-street",
+      "category_name": "Solar Street Light",
+      "title": "TR-ES-P Solar Street Light",
+      "image": "assets/products/TR-ES-P.png",
+      "lead": "High-lumen LED solar street light with a LiFePO4 battery, A+ solar panel and precision reflector optics in a durable ABS housing, built for road and community lighting.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "PIR sensor",
+          "p": "People bright, empty dims to save power."
+        },
+        {
+          "ic": "shield",
+          "h": "IP65 rated",
+          "p": "All-weather outdoor housing."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TR-ES-P 1",
+          "3.2V 4AH",
+          "6V/5W",
+          "900lm",
+          "520lm",
+          "205.9*289*44.3"
+        ],
+        [
+          "TR-ES-P 2",
+          "3.2V 5AH",
+          "6V/6W",
+          "1100lm",
+          "650lm",
+          "236.7*426*45.3"
+        ],
+        [
+          "TR-ES-P 3",
+          "3.2V 8AH",
+          "6V/12W",
+          "2200lm",
+          "1350lm",
+          "236.7*502*45.3"
+        ],
+        [
+          "TR-ES-P 4",
+          "3.2V 12AH",
+          "6V/16W",
+          "3300lm",
+          "2000lm",
+          "236.6*641*45.3"
+        ],
+        [
+          "TR-ES-P 5",
+          "3.2V 18AH",
+          "6V/20W",
+          "4700lm",
+          "2650lm",
+          "236.6*732*45.3"
+        ]
+      ]
+    },
+    {
+      "id": "TR-HS",
+      "category": "solar-street",
+      "category_name": "Solar Street Light",
+      "title": "TR-HS Solar Street Light",
+      "image": "assets/products/TR-HS.png",
+      "lead": "High-lumen LED solar street light with a LiFePO4 battery and A+ solar panel in a corrosion-resistant aluminum housing, built for reliable road and community lighting.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "PIR sensor",
+          "p": "People bright, empty dims to save power."
+        },
+        {
+          "ic": "shield",
+          "h": "IP65 rated",
+          "p": "All-weather outdoor housing."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "Lumen",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TR-HS A",
+          "30AH",
+          "30W",
+          "4200lm",
+          "3200lm"
+        ],
+        [
+          "TR-HS B",
+          "36AH",
+          "40W",
+          "4800lm",
+          "3600lm"
+        ],
+        [
+          "TR-HS B",
+          "48AH",
+          "40W",
+          "6400lm",
+          "4800lm"
+        ],
+        [
+          "TR-HS C",
+          "52AH",
+          "55W",
+          "6900lm",
+          "5600lm"
+        ],
+        [
+          "TR-HS C",
+          "60AH",
+          "55W",
+          "7800lm",
+          "6000lm"
+        ]
+      ]
+    },
+    {
+      "id": "TR-TS",
+      "category": "solar-street",
+      "category_name": "Solar Street Light",
+      "title": "TR-TS Solar Street Light",
+      "image": "assets/products/TR-TS.png",
+      "lead": "High-lumen LED solar street light with a LiFePO4 battery and A+ solar panel in a corrosion-resistant aluminum housing, built for reliable road and community lighting.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "PIR sensor",
+          "p": "People bright, empty dims to save power."
+        },
+        {
+          "ic": "shield",
+          "h": "IP65 rated",
+          "p": "All-weather outdoor housing."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "Lumen",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TR-TS-1",
+          "15AH",
+          "6V/15W",
+          "2000lm",
+          "419.2*217.1*113.5"
+        ],
+        [
+          "TR-TS-2",
+          "32AH",
+          "12V/30W",
+          "3800lm",
+          "552.6*310.6*113.4"
+        ],
+        [
+          "TR-TS-3",
+          "48AH",
+          "12V/45W",
+          "6000lm",
+          "802.6*310.3*116.3"
+        ],
+        [
+          "TR-TS-4",
+          "72AH",
+          "17V/63W",
+          "9000lm",
+          "887*399*173.4"
+        ],
+        [
+          "TR-TS-5",
+          "96AH",
+          "17V/85W",
+          "12000lm",
+          "1160*399.4*171.8"
+        ],
+        [
+          "TR-TS-6",
+          "128AH",
+          "21V/105W",
+          "14900lm",
+          "1438*399.4*172"
+        ]
+      ]
+    },
+    {
+      "id": "TR-LS",
+      "category": "solar-street",
+      "category_name": "Solar Street Light",
+      "title": "TR-LS Solar Street Light",
+      "image": "assets/products/TR-LS.png",
+      "lead": "High-lumen LED solar street light with a LiFePO4 battery and A+ solar panel in a durable ABS housing, built for reliable road and community lighting.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "PIR sensor",
+          "p": "People bright, empty dims to save power."
+        },
+        {
+          "ic": "shield",
+          "h": "IP65 rated",
+          "p": "All-weather outdoor housing."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "Lumen",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TR-LS 200W",
+          "5AH",
+          "6W",
+          "900lm",
+          "218.8*364.6*43.6"
+        ],
+        [
+          "TR-LS 300W",
+          "10AH",
+          "10W",
+          "1100lm",
+          "218.8*426.4*43.6"
+        ],
+        [
+          "TR-LS 400W",
+          "15AH",
+          "16W",
+          "1800lm",
+          "218.8*516.8*44.8"
+        ],
+        [
+          "TR-LS 500W",
+          "20AH",
+          "20W",
+          "2500lm",
+          "218.8*717*46.8"
+        ],
+        [
+          "TR-LS 600W",
+          "24AH",
+          "25W",
+          "3800lm",
+          "218.8*781.9*46.8"
+        ]
+      ]
+    },
+    {
+      "id": "TR-MS",
+      "category": "solar-street",
+      "category_name": "Solar Street Light",
+      "title": "TR-MS Solar Street Light",
+      "image": "assets/products/TR-MS.png",
+      "lead": "High-lumen LED solar street light with a LiFePO4 battery and A+ solar panel in a durable ABS housing, built for reliable road and community lighting.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "PIR sensor",
+          "p": "People bright, empty dims to save power."
+        },
+        {
+          "ic": "shield",
+          "h": "IP65 rated",
+          "p": "All-weather outdoor housing."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "Lumen",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TR-MS 400W",
+          "24AH",
+          "30W",
+          "3500lm",
+          "2800lm"
+        ],
+        [
+          "TR-MS 400W",
+          "30AH",
+          "36W",
+          "4800lm",
+          "3600lm"
+        ],
+        [
+          "TR-MS 500W",
+          "40AH",
+          "45W",
+          "6000lm",
+          "4500lm"
+        ],
+        [
+          "TR-MS 500W",
+          "48AH",
+          "45W",
+          "6400lm",
+          "4800lm"
+        ]
+      ]
+    },
+    {
+      "id": "TR-K1",
+      "category": "solar-street",
+      "category_name": "Solar Street Light",
+      "title": "TR-K1 Solar Street Light",
+      "image": "assets/products/TR-K1.png",
+      "lead": "High-lumen LED solar street light with a LiFePO4 battery and monocrystalline panel in a corrosion-resistant aluminum housing, built for reliable road and community lighting.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "PIR sensor",
+          "p": "People bright, empty dims to save power."
+        },
+        {
+          "ic": "shield",
+          "h": "IP65 rated",
+          "p": "All-weather outdoor housing."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "Lumen",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TR-K1",
+          "20AH",
+          "20W",
+          "1750lm",
+          "216*493*57"
+        ],
+        [
+          "TR-K1",
+          "40AH",
+          "40W",
+          "3500lm",
+          "216*493*57"
+        ]
+      ]
+    },
+    {
+      "id": "TR-K3",
+      "category": "solar-street",
+      "category_name": "Solar Street Light",
+      "title": "TR-K3 Solar Street Light",
+      "image": "assets/products/TR-K3.png",
+      "lead": "High-lumen LED solar street light with a LiFePO4 battery and high-efficiency TOPCON panel in a corrosion-resistant aluminum housing, built for reliable road and community lighting.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "PIR sensor",
+          "p": "People bright, empty dims to save power."
+        },
+        {
+          "ic": "shield",
+          "h": "IP65 rated",
+          "p": "All-weather outdoor housing."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH"
+      ],
+      "rows": [
+        [
+          "TR-K3 100W",
+          "20AH",
+          "30W",
+          ">0.9",
+          ">4KV"
+        ],
+        [
+          "TR-K3 150W",
+          "30AH",
+          "40W",
+          ">0.9",
+          ">4KV"
+        ],
+        [
+          "TR-K3 200W",
+          "40AH",
+          "50W",
+          ">0.9",
+          ">4KV"
+        ]
+      ]
+    },
+    {
+      "id": "TR-LT",
+      "category": "solar-street",
+      "category_name": "Solar Street Light",
+      "title": "TR-LT Solar Street Light",
+      "image": "assets/products/TR-LT.png",
+      "lead": "High-lumen LED solar street light with a LiFePO4 battery and A+ solar panel in a corrosion-resistant aluminum housing, built for reliable road and community lighting.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "PIR sensor",
+          "p": "People bright, empty dims to save power."
+        },
+        {
+          "ic": "shield",
+          "h": "IP65 rated",
+          "p": "All-weather outdoor housing."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH"
+      ],
+      "rows": [
+        [
+          "TR-LT A",
+          "25AH",
+          "30W",
+          "2650lm",
+          "207.2*494.6*86"
+        ],
+        [
+          "TR-LT A",
+          "30AH",
+          "40W",
+          "3800lm",
+          "207.2*494.6*86"
+        ],
+        [
+          "TR-LT B",
+          "40AH",
+          "45W",
+          "4200lm",
+          "241.8*579.2*86.2"
+        ],
+        [
+          "TR-LT B",
+          "55AH",
+          "60W",
+          "6900lm",
+          "241.8*579.2*86.2"
+        ]
+      ]
+    },
+    {
+      "id": "TR10",
+      "category": "solar-street",
+      "category_name": "Solar Street Light",
+      "title": "TR10 Solar Street Light",
+      "image": "assets/products/TR10.png",
+      "lead": "High-lumen LED solar street light with a LiFePO4 battery and A+ solar panel in a corrosion-resistant aluminum housing, built for reliable road and community lighting.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "PIR sensor",
+          "p": "People bright, empty dims to save power."
+        },
+        {
+          "ic": "shield",
+          "h": "IP65 rated",
+          "p": "All-weather outdoor housing."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "Lumen",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TR10-A",
+          "10AH",
+          "12W",
+          "1350lm",
+          "154.9*400.5*64.7"
+        ],
+        [
+          "TR10-B",
+          "20AH",
+          "20W",
+          "2650lm",
+          "182.2*452.2*68.7"
+        ],
+        [
+          "TR10-C",
+          "30AH",
+          "30W",
+          "3800lm",
+          "199.9*517.2*68.7"
+        ]
+      ]
+    },
+    {
+      "id": "TR86",
+      "category": "solar-street",
+      "category_name": "Solar Street Light",
+      "title": "TR86 Solar Street Light",
+      "image": "assets/products/TR86.png",
+      "lead": "High-lumen LED solar street light with a LiFePO4 battery and A+ solar panel in a corrosion-resistant aluminum housing, built for reliable road and community lighting.",
+      "features": [
+        {
+          "ic": "battery",
+          "h": "LiFePO4 battery",
+          "p": "Discharge depth up to 95%."
+        },
+        {
+          "ic": "panel",
+          "h": "A+ solar panel",
+          "p": "Complete IV curve, high efficiency."
+        },
+        {
+          "ic": "sensor",
+          "h": "PIR sensor",
+          "p": "People bright, empty dims to save power."
+        },
+        {
+          "ic": "shield",
+          "h": "IP65 rated",
+          "p": "All-weather outdoor housing."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "Lumen",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TR86",
+          "60AH",
+          "6V/60W",
+          "5900lm",
+          "204*531.7*69"
+        ]
+      ]
+    },
+    {
+      "id": "IK06-EC",
+      "category": "flood-light",
+      "category_name": "Flood Light",
+      "title": "IK06-EC Flood Light",
+      "image": "assets/products/IK06-EC.png",
+      "lead": "Grid-tied LED flood light with high-efficacy chips, reliable driver and surge protection, for facades, yards and outdoor areas.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen LED",
+          "p": "High efficacy, 50,000 hour lifespan."
+        },
+        {
+          "ic": "bolt",
+          "h": "Stable power factor",
+          "p": "High PF driver for efficient operation."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD guards against voltage spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Durable housing",
+          "p": "IP rated, die-cast aluminium body."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "IK06-EC 10W",
+          "90-100/130-140lm/W",
+          ">0.9",
+          ">2KV",
+          "104*131*21"
+        ],
+        [
+          "IK06-EC 20W",
+          "90-100/130-140lm/W",
+          ">0.9",
+          ">2KV",
+          "115*148*21"
+        ],
+        [
+          "IK06-EC 30W",
+          "90-100/130-140lm/W",
+          ">0.9",
+          ">2KV",
+          "147*185*22"
+        ],
+        [
+          "IK06-EC 50W",
+          "90-100/130-140lm/W",
+          ">0.9",
+          ">4KV",
+          "172*216*23"
+        ],
+        [
+          "IK06-EC 100W",
+          "90-100/130-140lm/W",
+          ">0.9",
+          ">6KV",
+          "217*267*24"
+        ],
+        [
+          "IK06-EC 150W",
+          "90-100/130-140lm/W",
+          ">0.9",
+          ">8KV",
+          "247*301*26"
+        ],
+        [
+          "IK06-EC 200W",
+          "90-100/130-140lm/W",
+          ">0.9",
+          ">8KV",
+          "282*300*28"
+        ],
+        [
+          "IK06-EC 300W",
+          "90-100/130-140lm/W",
+          ">0.9",
+          ">10KV",
+          "357*421*32"
+        ]
+      ]
+    },
+    {
+      "id": "BK06",
+      "category": "flood-light",
+      "category_name": "Flood Light",
+      "title": "BK06 Flood Light",
+      "image": "assets/products/BK06.png",
+      "lead": "Grid-tied LED flood light with high-efficacy chips, reliable driver and surge protection, for facades, yards and outdoor areas.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen LED",
+          "p": "High efficacy, 50,000 hour lifespan."
+        },
+        {
+          "ic": "bolt",
+          "h": "Stable power factor",
+          "p": "High PF driver for efficient operation."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD guards against voltage spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Durable housing",
+          "p": "IP rated, die-cast aluminium body."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "BK06 30W",
+          "90-100lm/W ,130-150lm/W",
+          ">0.9",
+          ">2KV",
+          "166.4*158.1*27.5"
+        ],
+        [
+          "BK06 50W",
+          "90-100lm/W ,130-150lm/W",
+          ">0.9",
+          ">4KV",
+          "199.4*181.9*28.5"
+        ],
+        [
+          "BK06 100W",
+          "90-100lm/W ,130-150lm/W",
+          ">0.9",
+          ">6KV",
+          "251.8*230.6*29.5"
+        ],
+        [
+          "BK06 150W",
+          "90-100lm/W ,130-150lm/W",
+          ">0.9",
+          ">8KV",
+          "283.4*259.7*33.5"
+        ],
+        [
+          "BK06 200W",
+          "90-100lm/W ,130-150lm/W",
+          ">0.9",
+          ">8KV",
+          "321.7*289.8*34.5"
+        ],
+        [
+          "BK06 300W",
+          "90-100lm/W ,130-150lm/W",
+          ">0.9",
+          ">10KV",
+          "429*319*40"
+        ],
+        [
+          "BK06 400W",
+          "90-100lm/W ,130-150lm/W",
+          ">0.9",
+          ">10KV",
+          "494*375*44"
+        ],
+        [
+          "BK06 500W",
+          "90-100lm/W ,130-150lm/W",
+          ">0.9",
+          ">10KV",
+          "564*421*51"
+        ]
+      ]
+    },
+    {
+      "id": "BK10",
+      "category": "flood-light",
+      "category_name": "Flood Light",
+      "title": "BK10 Flood Light",
+      "image": "assets/products/BK10.png",
+      "lead": "Grid-tied LED flood light with high-efficacy chips, reliable driver and surge protection, for facades, yards and outdoor areas.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen LED",
+          "p": "High efficacy, 50,000 hour lifespan."
+        },
+        {
+          "ic": "bolt",
+          "h": "Stable power factor",
+          "p": "High PF driver for efficient operation."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD guards against voltage spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Durable housing",
+          "p": "IP rated, die-cast aluminium body."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "BK10 10W",
+          "90-100lm/W",
+          ">0.9",
+          ">2KV",
+          "108.6*92.8*19.7"
+        ],
+        [
+          "BK10 20W",
+          "90-100lm/W",
+          ">0.9",
+          ">4KV",
+          "122*106.5*20.2"
+        ],
+        [
+          "BK10 30W",
+          "90-100lm/W",
+          ">0.9",
+          ">6KV",
+          "147*140.9*20.2"
+        ],
+        [
+          "BK10 50W",
+          "90-100lm/W",
+          ">0.9",
+          ">8KV",
+          "188.4*162.3*25"
+        ],
+        [
+          "BK10 100W",
+          "90-100lm/W",
+          ">0.9",
+          ">8KV",
+          "239*200.5*26"
+        ],
+        [
+          "BK10 150W",
+          "90-100lm/W",
+          ">0.9",
+          ">10KV",
+          "287.8*234*26"
+        ],
+        [
+          "BK10 200W",
+          "90-100lm/W",
+          ">0.9",
+          ">10KV",
+          "333.4*272.7*26"
+        ]
+      ]
+    },
+    {
+      "id": "IK10",
+      "category": "flood-light",
+      "category_name": "Flood Light",
+      "title": "IK10 Flood Light",
+      "image": "assets/products/IK10.png",
+      "lead": "Grid-tied LED flood light with high-efficacy chips, reliable driver and surge protection, for facades, yards and outdoor areas.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen LED",
+          "p": "High efficacy, 50,000 hour lifespan."
+        },
+        {
+          "ic": "bolt",
+          "h": "Stable power factor",
+          "p": "High PF driver for efficient operation."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD guards against voltage spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Durable housing",
+          "p": "IP rated, die-cast aluminium body."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "IK10 10W",
+          "100-120lm/W",
+          ">0.9",
+          ">2KV",
+          "108.6*92.8*19.7"
+        ],
+        [
+          "IK10 20W",
+          "100-120lm/W",
+          ">0.9",
+          ">4KV",
+          "112*143*20"
+        ],
+        [
+          "IK10 30W",
+          "100-120lm/W",
+          ">0.9",
+          ">6KV",
+          "127*160*21"
+        ],
+        [
+          "IK10 50W",
+          "100-120lm/W",
+          ">0.9",
+          ">8KV",
+          "153*191*25"
+        ],
+        [
+          "IK10 100W",
+          "100-120lm/W",
+          ">0.9",
+          ">8KV",
+          "205*236*26"
+        ],
+        [
+          "IK10 150W",
+          "100-120lm/W",
+          ">0.9",
+          ">10KV",
+          "245*283*26"
+        ],
+        [
+          "IK10 200W",
+          "100-120lm/W",
+          ">0.9",
+          ">10KV",
+          "273*324*26"
+        ]
+      ]
+    },
+    {
+      "id": "BK05",
+      "category": "flood-light",
+      "category_name": "Flood Light",
+      "title": "BK05 Flood Light",
+      "image": "assets/products/BK05.png",
+      "lead": "Grid-tied LED flood light with high-efficacy chips, reliable driver and surge protection, for facades, yards and outdoor areas.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen LED",
+          "p": "High efficacy, 50,000 hour lifespan."
+        },
+        {
+          "ic": "bolt",
+          "h": "Stable power factor",
+          "p": "High PF driver for efficient operation."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD guards against voltage spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Durable housing",
+          "p": "IP rated, die-cast aluminium body."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "BK05 30W",
+          "130-140/130-150lm/W",
+          ">0.9",
+          ">2KV",
+          "169*140*29"
+        ],
+        [
+          "BK05 50W",
+          "130-140/130-150lm/W",
+          ">0.9",
+          ">4KV",
+          "202*167*31"
+        ],
+        [
+          "BK05 100W",
+          "130-140/130-150lm/W",
+          ">0.9",
+          ">6KV",
+          "260*225*34"
+        ],
+        [
+          "BK05 150W",
+          "130-140/130-150lm/W",
+          ">0.9",
+          ">8KV",
+          "300*256*38"
+        ],
+        [
+          "BK05 200W",
+          "130-140/130-150lm/W",
+          ">0.9",
+          ">8KV",
+          "345*291*38"
+        ],
+        [
+          "BK05 300W",
+          "130-140/130-150lm/W",
+          ">0.9",
+          ">10KV",
+          "400*331*49"
+        ],
+        [
+          "BK05 400W",
+          "130-140/130-150lm/W",
+          ">0.9",
+          ">10KV",
+          "469*393*53"
+        ],
+        [
+          "BK05 500W",
+          "130-140/130-150lm/W",
+          ">0.9",
+          ">10KV",
+          "535*434*60"
+        ]
+      ]
+    },
+    {
+      "id": "IK05",
+      "category": "flood-light",
+      "category_name": "Flood Light",
+      "title": "IK05 Flood Light",
+      "image": "assets/products/IK05.png",
+      "lead": "Grid-tied LED flood light with high-efficacy chips, reliable driver and surge protection, for facades, yards and outdoor areas.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen LED",
+          "p": "High efficacy, 50,000 hour lifespan."
+        },
+        {
+          "ic": "bolt",
+          "h": "Stable power factor",
+          "p": "High PF driver for efficient operation."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD guards against voltage spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Durable housing",
+          "p": "IP rated, die-cast aluminium body."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "IK05 30W",
+          "150-160lm/W",
+          ">0.9",
+          ">2KV",
+          "154*170*32"
+        ],
+        [
+          "IK05 50W",
+          "150-160lm/W",
+          ">0.9",
+          ">4KV",
+          "167.7*233.3*32"
+        ],
+        [
+          "IK05 100W",
+          "150-160lm/W",
+          ">0.9",
+          ">6KV",
+          "218.4*281.6*32"
+        ],
+        [
+          "IK05 200W",
+          "150-160lm/W",
+          ">0.9",
+          ">8KV",
+          "282.2*367*33"
+        ],
+        [
+          "IK05 300W",
+          "150-160lm/W",
+          ">0.9",
+          ">10KV",
+          "390.8*358.6*49.4"
+        ],
+        [
+          "IK05 400W",
+          "150-160lm/W",
+          ">0.9",
+          ">10KV",
+          "418.8*411*49.9"
+        ],
+        [
+          "IK05 500W",
+          "150-160lm/W",
+          ">0.9",
+          ">10KV",
+          "452.9*465.3*49.9"
+        ]
+      ]
+    },
+    {
+      "id": "EK05-ZS",
+      "category": "flood-light",
+      "category_name": "Flood Light",
+      "title": "EK05-ZS Flood Light",
+      "image": "assets/products/EK05-ZS.png",
+      "lead": "Grid-tied LED flood light with high-efficacy chips, reliable driver and surge protection, for facades, yards and outdoor areas.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen LED",
+          "p": "High efficacy, 50,000 hour lifespan."
+        },
+        {
+          "ic": "bolt",
+          "h": "Stable power factor",
+          "p": "High PF driver for efficient operation."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD guards against voltage spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Durable housing",
+          "p": "IP rated, die-cast aluminium body."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "EK05-ZS 10W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">2KV",
+          "developing"
+        ],
+        [
+          "EK05-ZS 20W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">2KV",
+          "developing"
+        ],
+        [
+          "EK05-ZS 30W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">2KV",
+          "182*138*26"
+        ],
+        [
+          "EK05-ZS 50W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">2KV",
+          "203*155*27"
+        ],
+        [
+          "EK05-ZS 100W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">4KV",
+          "257*206*27"
+        ]
+      ]
+    },
+    {
+      "id": "EK05-ZC",
+      "category": "flood-light",
+      "category_name": "Flood Light",
+      "title": "EK05-ZC Flood Light",
+      "image": "assets/products/EK05-ZC.png",
+      "lead": "Grid-tied LED flood light with high-efficacy chips, reliable driver and surge protection, for facades, yards and outdoor areas.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen LED",
+          "p": "High efficacy, 50,000 hour lifespan."
+        },
+        {
+          "ic": "bolt",
+          "h": "Stable power factor",
+          "p": "High PF driver for efficient operation."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD guards against voltage spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Durable housing",
+          "p": "IP rated, die-cast aluminium body."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "EK05-ZC 30W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">2KV",
+          "182*138*27"
+        ],
+        [
+          "EK05-ZC 50W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">2KV",
+          "203*155*27"
+        ],
+        [
+          "EK05-ZC 100W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">4KV",
+          "257*206*27"
+        ],
+        [
+          "EK05-ZC 150W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">6KV",
+          "developing"
+        ],
+        [
+          "EK05-ZC 200W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">8KV",
+          "developing"
+        ],
+        [
+          "EK05-ZC 150W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">6KV",
+          "developing"
+        ],
+        [
+          "EK05-ZC 200W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">8KV",
+          "developing"
+        ],
+        [
+          "EK05-ZC 300W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">8KV",
+          "developing"
+        ]
+      ]
+    },
+    {
+      "id": "EK05-ES",
+      "category": "flood-light",
+      "category_name": "Flood Light",
+      "title": "EK05-ES Flood Light",
+      "image": "assets/products/EK05-ES.png",
+      "lead": "Grid-tied LED flood light with high-efficacy chips, reliable driver and surge protection, for facades, yards and outdoor areas.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen LED",
+          "p": "High efficacy, 50,000 hour lifespan."
+        },
+        {
+          "ic": "bolt",
+          "h": "Stable power factor",
+          "p": "High PF driver for efficient operation."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD guards against voltage spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Durable housing",
+          "p": "IP rated, die-cast aluminium body."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "EK05-ES 20W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">2KV",
+          "141*115*26"
+        ],
+        [
+          "EK05-ES 30W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">2KV",
+          "181*136*26"
+        ],
+        [
+          "EK05-ES 50W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">2KV",
+          "201*158*27"
+        ],
+        [
+          "EK05-ES 100W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">4KV",
+          "254*209*27"
+        ],
+        [
+          "EK05-ES 150W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">6KV",
+          "327*248*30"
+        ],
+        [
+          "EK05-ES 200W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">8KV",
+          "387*291*31"
+        ],
+        [
+          "EK05-ES 300W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">8KV",
+          "453*327*33"
+        ]
+      ]
+    },
+    {
+      "id": "EK05-EC",
+      "category": "flood-light",
+      "category_name": "Flood Light",
+      "title": "EK05-EC Flood Light",
+      "image": "assets/products/EK05-EC.png",
+      "lead": "Grid-tied LED flood light with high-efficacy chips, reliable driver and surge protection, for facades, yards and outdoor areas.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen LED",
+          "p": "High efficacy, 50,000 hour lifespan."
+        },
+        {
+          "ic": "bolt",
+          "h": "Stable power factor",
+          "p": "High PF driver for efficient operation."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD guards against voltage spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Durable housing",
+          "p": "IP rated, die-cast aluminium body."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "EK05-EC 20W",
+          "100-110lm/W",
+          ">0.9",
+          ">2KV",
+          "141*123*27"
+        ],
+        [
+          "EK05-EC 30W",
+          "100-110lm/W",
+          ">0.9",
+          ">2KV",
+          "181*141*27"
+        ],
+        [
+          "EK05-EC 50W",
+          "100-110lm/W",
+          ">0.9",
+          ">2KV",
+          "201*162*27"
+        ],
+        [
+          "EK05-EC 100W",
+          "100-110lm/W",
+          ">0.9",
+          ">4KV",
+          "254*211*27"
+        ],
+        [
+          "EK05-EC 150W",
+          "100-110lm/W",
+          ">0.9",
+          ">6KV",
+          "324*248*30"
+        ],
+        [
+          "EK05-EC 200W",
+          "100-110lm/W",
+          ">0.9",
+          ">8KV",
+          "387*291*31"
+        ],
+        [
+          "EK05-EC 300W",
+          "100-110lm/W",
+          ">0.9",
+          ">8KV",
+          "453*327*30"
+        ]
+      ]
+    },
+    {
+      "id": "EK05-E",
+      "category": "flood-light",
+      "category_name": "Flood Light",
+      "title": "EK05-E Flood Light",
+      "image": "assets/products/EK05-E.png",
+      "lead": "Grid-tied LED flood light with high-efficacy chips, reliable driver and surge protection, for facades, yards and outdoor areas.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen LED",
+          "p": "High efficacy, 50,000 hour lifespan."
+        },
+        {
+          "ic": "bolt",
+          "h": "Stable power factor",
+          "p": "High PF driver for efficient operation."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD guards against voltage spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Durable housing",
+          "p": "IP rated, die-cast aluminium body."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "EK05-E 10W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">2KV",
+          "108.7*103.8*26"
+        ],
+        [
+          "EK05-E 20W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">2KV",
+          "121.7*121.8*26"
+        ],
+        [
+          "EK05-E 30W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">2KV",
+          "154.7*149.9*26"
+        ],
+        [
+          "EK05-E 50W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">4KV",
+          "187.2*187*35.6"
+        ],
+        [
+          "EK05-E 100W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">6KV",
+          "235*227.6*37.6"
+        ],
+        [
+          "EK05-E 150W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">8KV",
+          "252.8*250*38.6"
+        ],
+        [
+          "EK05-E 200W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">8KV",
+          "291.5*276.7*41.6"
+        ],
+        [
+          "EK05-E 300W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">10KV",
+          "357.5*328.7*44.6"
+        ]
+      ]
+    },
+    {
+      "id": "IK03-EC",
+      "category": "flood-light",
+      "category_name": "Flood Light",
+      "title": "IK03-EC Flood Light",
+      "image": "assets/products/IK03-EC.png",
+      "lead": "Grid-tied LED flood light with high-efficacy chips, reliable driver and surge protection, for facades, yards and outdoor areas.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen LED",
+          "p": "High efficacy, 50,000 hour lifespan."
+        },
+        {
+          "ic": "bolt",
+          "h": "Stable power factor",
+          "p": "High PF driver for efficient operation."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD guards against voltage spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Durable housing",
+          "p": "IP rated, die-cast aluminium body."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "IK03-EC 30W",
+          "90-100/120-130lm/W",
+          ">0.9",
+          ">2KV",
+          "135*147*27"
+        ],
+        [
+          "IK03-EC 50W",
+          "90-100/120-130lm/W",
+          ">0.9",
+          ">4KV",
+          "171*185*28"
+        ],
+        [
+          "IK03-EC 100W",
+          "90-100/120-130lm/W",
+          ">0.9",
+          ">6KV",
+          "216*233*30"
+        ],
+        [
+          "IK03-EC 150W",
+          "90-100/120-130lm/W",
+          ">0.9",
+          ">8KV",
+          "254*273*31"
+        ],
+        [
+          "IK03-EC 200W",
+          "90-100/120-130lm/W",
+          ">0.9",
+          ">8KV",
+          "288*313*33"
+        ],
+        [
+          "IK03-EC 300W",
+          "90-100/120-130lm/W",
+          ">0.9",
+          ">10KV",
+          "350*378*37"
+        ]
+      ]
+    },
+    {
+      "id": "IK03-E2",
+      "category": "flood-light",
+      "category_name": "Flood Light",
+      "title": "IK03-E2 Flood Light",
+      "image": "assets/products/IK03-E2.png",
+      "lead": "Grid-tied LED flood light with high-efficacy chips, reliable driver and surge protection, for facades, yards and outdoor areas.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen LED",
+          "p": "High efficacy, 50,000 hour lifespan."
+        },
+        {
+          "ic": "bolt",
+          "h": "Stable power factor",
+          "p": "High PF driver for efficient operation."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD guards against voltage spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Durable housing",
+          "p": "IP rated, die-cast aluminium body."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "IK03-E2 10W",
+          "90-105/130-140lm/W",
+          ">0.9",
+          ">2KV",
+          "89.5*120.8*22.9"
+        ],
+        [
+          "IK03-E2 20W",
+          "90-105/130-140lm/W",
+          ">0.9",
+          ">2KV",
+          "103.2*136.9*23.2"
+        ],
+        [
+          "IK03-E2 30W",
+          "90-105/130-140lm/W",
+          ">0.9",
+          ">2KV",
+          "132.8*172.3*31"
+        ],
+        [
+          "IK03-E2 50W",
+          "90-105/130-140lm/W",
+          ">0.9",
+          ">4KV",
+          "158.8*202.3*31.7"
+        ],
+        [
+          "IK03-E2 100W",
+          "90-105/130-140lm/W",
+          ">0.9",
+          ">6KV",
+          "199.3*246.4*32.8"
+        ],
+        [
+          "IK03-E2 150W",
+          "90-105/130-140lm/W",
+          ">0.9",
+          ">8KV",
+          "230.3*284.9*32.7"
+        ],
+        [
+          "IK03-E2 200W",
+          "90-105/130-140lm/W",
+          ">0.9",
+          ">8KV",
+          "271.6*329.3*37.5"
+        ],
+        [
+          "IK03-E2 300W",
+          "90-105/130-140lm/W",
+          ">0.9",
+          ">10KV",
+          "301.1*404.5*48.9"
+        ],
+        [
+          "IK03-E2 400W",
+          "90-105/130-140lm/W",
+          ">0.9",
+          ">10KV",
+          "348.4*443*49.9"
+        ],
+        [
+          "IK03-E2 500W",
+          "90-105/130-140lm/W",
+          ">0.9",
+          ">10KV",
+          "423.6*505.8*52"
+        ]
+      ]
+    },
+    {
+      "id": "EK02-2",
+      "category": "flood-light",
+      "category_name": "Flood Light",
+      "title": "EK02-2 Flood Light",
+      "image": "assets/products/EK02-2.png",
+      "lead": "Grid-tied LED flood light with high-efficacy chips, reliable driver and surge protection, for facades, yards and outdoor areas.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen LED",
+          "p": "High efficacy, 50,000 hour lifespan."
+        },
+        {
+          "ic": "bolt",
+          "h": "Stable power factor",
+          "p": "High PF driver for efficient operation."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD guards against voltage spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Durable housing",
+          "p": "IP rated, die-cast aluminium body."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "EK02-2 10W",
+          "90-100/110-120lm/W",
+          ">0.9",
+          ">2KV",
+          "94.7*73.7*24.5"
+        ],
+        [
+          "EK02-2 20W",
+          "90-100/110-120lm/W",
+          ">0.9",
+          ">2KV",
+          "110.6*87.3*26.8"
+        ],
+        [
+          "EK02-2 30W",
+          "90-100/110-120lm/W",
+          ">0.9",
+          ">2KV",
+          "147.5*113.5*25.6"
+        ],
+        [
+          "EK02-2 50W",
+          "90-100/110-120lm/W",
+          ">0.9",
+          ">4KV",
+          "187.2*144.2*27.7"
+        ],
+        [
+          "EK02-2 100W",
+          "90-100/110-120lm/W",
+          ">0.9",
+          ">6KV",
+          "246.3*189.4*30"
+        ],
+        [
+          "EK02-2 150W",
+          "90-100/110-120lm/W",
+          ">0.9",
+          ">8KV",
+          "291.6*226.7*33.3"
+        ],
+        [
+          "EK02-2 200W",
+          "90-100/110-120lm/W",
+          ">0.9",
+          ">8KV",
+          "348.4*255.3*34.5"
+        ],
+        [
+          "EK02-2 300W",
+          "90-100/110-120lm/W",
+          ">0.9",
+          ">10KV",
+          "408*309.5*47"
+        ]
+      ]
+    },
+    {
+      "id": "EK05",
+      "category": "flood-light",
+      "category_name": "Flood Light",
+      "title": "EK05 Flood Light",
+      "image": "assets/products/EK05.png",
+      "lead": "Grid-tied LED flood light with high-efficacy chips, reliable driver and surge protection, for facades, yards and outdoor areas.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen LED",
+          "p": "High efficacy, 50,000 hour lifespan."
+        },
+        {
+          "ic": "bolt",
+          "h": "Stable power factor",
+          "p": "High PF driver for efficient operation."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD guards against voltage spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Durable housing",
+          "p": "IP rated, die-cast aluminium body."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "EK05 10W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">2KV",
+          "97*101*26"
+        ],
+        [
+          "EK05 20W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">2KV",
+          "111*120*28"
+        ],
+        [
+          "EK05 30W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">2KV",
+          "139*156*30"
+        ],
+        [
+          "EK05 50W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">4KV",
+          "165*188*32"
+        ],
+        [
+          "EK05 100W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">6KV",
+          "203*242*34"
+        ],
+        [
+          "EK05 150W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">8KV",
+          "230*279*35"
+        ],
+        [
+          "EK05 200W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">8KV",
+          "276*329*37"
+        ],
+        [
+          "EK05 300W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">10KV",
+          "312*379*45"
+        ],
+        [
+          "EK05 400W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">10KV",
+          "385*471*48"
+        ],
+        [
+          "EK05 500W",
+          "90-95/110-120lm/W",
+          ">0.9",
+          ">10KV",
+          "437*536*52"
+        ]
+      ]
+    },
+    {
+      "id": "EK06",
+      "category": "flood-light",
+      "category_name": "Flood Light",
+      "title": "EK06 Flood Light",
+      "image": "assets/products/EK06.png",
+      "lead": "Grid-tied LED flood light with high-efficacy chips, reliable driver and surge protection, for facades, yards and outdoor areas.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen LED",
+          "p": "High efficacy, 50,000 hour lifespan."
+        },
+        {
+          "ic": "bolt",
+          "h": "Stable power factor",
+          "p": "High PF driver for efficient operation."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD guards against voltage spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Durable housing",
+          "p": "IP rated, die-cast aluminium body."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "EK06 10W",
+          "80-100lm/W",
+          ">0.9",
+          ">2KV",
+          "84*71*27"
+        ],
+        [
+          "EK06 20W",
+          "80-100lm/W",
+          ">0.9",
+          ">4KV",
+          "100*85*27"
+        ],
+        [
+          "EK06 30W",
+          "80-100lm/W",
+          ">0.9",
+          ">6KV",
+          "141.7*128.3*22."
+        ],
+        [
+          "EK06 50W",
+          "80-100lm/W",
+          ">0.9",
+          ">6KV",
+          "5193.4*166.2*23."
+        ],
+        [
+          "EK06 100W",
+          "80-100lm/W",
+          ">0.9",
+          ">6KV",
+          "5244.4*205.2*25.5"
+        ],
+        [
+          "EK06 150W",
+          "80-100lm/W",
+          ">0.9",
+          ">8KV",
+          "281.8*230.3*29"
+        ],
+        [
+          "EK06 200W",
+          "80-100lm/W",
+          ">0.9",
+          ">8KV",
+          "332.8*272.1*31"
+        ]
+      ]
+    },
+    {
+      "id": "GK-E",
+      "category": "flood-light",
+      "category_name": "Flood Light",
+      "title": "GK-E Flood Light",
+      "image": "assets/products/GK-E.png",
+      "lead": "Grid-tied LED flood light with high-efficacy chips, reliable driver and surge protection, for facades, yards and outdoor areas.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen LED",
+          "p": "High efficacy, 50,000 hour lifespan."
+        },
+        {
+          "ic": "bolt",
+          "h": "Stable power factor",
+          "p": "High PF driver for efficient operation."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD guards against voltage spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Durable housing",
+          "p": "IP rated, die-cast aluminium body."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "GK-E 100W",
+          "150-160lM/W",
+          ">0.9",
+          ">6KV",
+          "278*250*45"
+        ],
+        [
+          "GK-E 150W",
+          "150-160lM/W",
+          ">0.9",
+          ">8KV",
+          "316*282*48"
+        ],
+        [
+          "GK-E 200W",
+          "150-160lM/W",
+          ">0.9",
+          ">8KV",
+          "360*324*48"
+        ],
+        [
+          "GK-E 300W",
+          "150-160lM/W",
+          ">0.9",
+          ">10KV",
+          "425*346*56"
+        ],
+        [
+          "GK-E 400W",
+          "150-160lM/W",
+          ">0.9",
+          ">10KV",
+          "490*401*56"
+        ],
+        [
+          "GK-E 500W",
+          "150-160lM/W",
+          ">0.9",
+          ">10KV",
+          "540*441*60"
+        ]
+      ]
+    },
+    {
+      "id": "GK-P",
+      "category": "flood-light",
+      "category_name": "Flood Light",
+      "title": "GK-P Flood Light",
+      "image": "assets/products/GK-P.png",
+      "lead": "Grid-tied LED flood light with high-efficacy chips, reliable driver and surge protection, for facades, yards and outdoor areas.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen LED",
+          "p": "High efficacy, 50,000 hour lifespan."
+        },
+        {
+          "ic": "bolt",
+          "h": "Stable power factor",
+          "p": "High PF driver for efficient operation."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD guards against voltage spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Durable housing",
+          "p": "IP rated, die-cast aluminium body."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "GK-P 50W",
+          "150-160lM/W",
+          ">0.9",
+          ">4KV",
+          "227.5*269.6*50"
+        ],
+        [
+          "GK-P 100W",
+          "150-160lM/W",
+          ">0.9",
+          ">6KV",
+          "269.2*306.4*50"
+        ],
+        [
+          "GK-P 150W",
+          "150-160lM/W",
+          ">0.9",
+          ">8KV",
+          "319.6*369.6*54"
+        ],
+        [
+          "GK-P 200W",
+          "150-160lM/W",
+          ">0.9",
+          ">8KV",
+          "353.7*403.8*57"
+        ],
+        [
+          "GK-P 300W",
+          "150-160lM/W",
+          ">0.9",
+          ">10KV",
+          "401.2*450*60"
+        ],
+        [
+          "GK-P 400W",
+          "150-160lM/W",
+          ">0.9",
+          ">10KV",
+          "507.7*442.6*64"
+        ],
+        [
+          "GK-P 500W",
+          "150-160lM/W",
+          ">0.9",
+          ">10KV",
+          "507.7*442.6*64"
+        ],
+        [
+          "GK-P 600W",
+          "150-160lM/W",
+          ">0.9",
+          ">10KV",
+          "608.7*524.6*67"
+        ]
+      ]
+    },
+    {
+      "id": "AK02",
+      "category": "flood-light",
+      "category_name": "Flood Light",
+      "title": "AK02 Flood Light",
+      "image": "assets/products/AK02.png",
+      "lead": "Grid-tied LED flood light with high-efficacy chips, reliable driver and surge protection, for facades, yards and outdoor areas.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen LED",
+          "p": "High efficacy, 50,000 hour lifespan."
+        },
+        {
+          "ic": "bolt",
+          "h": "Stable power factor",
+          "p": "High PF driver for efficient operation."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD guards against voltage spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Durable housing",
+          "p": "IP rated, die-cast aluminium body."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "AK02 10W",
+          "80-90/110-120lm/W",
+          ">0.9",
+          ">2KV",
+          "94.6*81.9*35.2"
+        ],
+        [
+          "AK02 20W",
+          "80-90/110-120lm/W",
+          ">0.9",
+          ">2KV",
+          "117.5*101.7*36.3"
+        ],
+        [
+          "AK02 30W",
+          "80-90/110-120lm/W",
+          ">0.9",
+          ">2KV",
+          "165.2*133.2*38.3"
+        ],
+        [
+          "AK02 50W",
+          "80-90/110-120lm/W",
+          ">0.9",
+          ">4KV",
+          "200.8*164*45"
+        ],
+        [
+          "AK02 100W",
+          "80-90/110-120lm/W",
+          ">0.9",
+          ">6KV",
+          "251.8*203*49.5"
+        ]
+      ]
+    },
+    {
+      "id": "EK03",
+      "category": "flood-light",
+      "category_name": "Flood Light",
+      "title": "EK03 Flood Light",
+      "image": "assets/products/EK03.png",
+      "lead": "Grid-tied LED flood light with high-efficacy chips, reliable driver and surge protection, for facades, yards and outdoor areas.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen LED",
+          "p": "High efficacy, 50,000 hour lifespan."
+        },
+        {
+          "ic": "bolt",
+          "h": "Stable power factor",
+          "p": "High PF driver for efficient operation."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD guards against voltage spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Durable housing",
+          "p": "IP rated, die-cast aluminium body."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "EK03 10W",
+          "80-90/100-110lm/W",
+          ">0.9",
+          ">2KV",
+          "84*71*27"
+        ],
+        [
+          "EK03 20W",
+          "80-90/100-110lm/W",
+          ">0.9",
+          ">2KV",
+          "100*85*27"
+        ],
+        [
+          "EK03 30W",
+          "80-90/100-110lm/W",
+          ">0.9",
+          ">2KV",
+          "140*104*26"
+        ],
+        [
+          "EK03 50W",
+          "80-90/100-110lm/W",
+          ">0.9",
+          ">4KV",
+          "180*139*29"
+        ],
+        [
+          "EK03 100W",
+          "80-90/100-110lm/W",
+          ">0.9",
+          ">6KV",
+          "264*193*32"
+        ],
+        [
+          "EK03 150W",
+          "80-90/100-110lm/W",
+          ">0.9",
+          ">8KV",
+          "317*229*36"
+        ],
+        [
+          "EK03 200W",
+          "80-90/100-110lm/W",
+          ">0.9",
+          ">8KV",
+          "380*274*40"
+        ]
+      ]
+    },
+    {
+      "id": "RH02",
+      "category": "street-light",
+      "category_name": "Street Light",
+      "title": "RH02 Street Light",
+      "image": "assets/products/RH02.png",
+      "lead": "Grid-tied LED street light with professional driver, precision road optics and strong thermal management for highways and urban roads.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "Road optics",
+          "p": "Uniform illumination across road classes."
+        },
+        {
+          "ic": "bolt",
+          "h": "Professional driver",
+          "p": "High PF, stable and long lasting."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD protects against lightning and spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Thermal design",
+          "p": "Die-cast housing for excellent heat dissipation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "RH02 50W",
+          "130-160lm/W",
+          ">0.9",
+          ">4KV",
+          "209*500"
+        ],
+        [
+          "RH02 100W",
+          "130-160lm/W",
+          ">0.9",
+          ">6KV",
+          "244*566"
+        ],
+        [
+          "RH02 150W",
+          "130-160lm/W",
+          ">0.9",
+          ">8KV",
+          "253*642"
+        ],
+        [
+          "RH02 200W",
+          "130-160lm/W",
+          ">0.9",
+          ">8KV",
+          "303*722"
+        ]
+      ]
+    },
+    {
+      "id": "RF",
+      "category": "street-light",
+      "category_name": "Street Light",
+      "title": "RF Street Light",
+      "image": "assets/products/RF.png",
+      "lead": "Grid-tied LED street light with professional driver, precision road optics and strong thermal management for highways and urban roads.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "Road optics",
+          "p": "Uniform illumination across road classes."
+        },
+        {
+          "ic": "bolt",
+          "h": "Professional driver",
+          "p": "High PF, stable and long lasting."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD protects against lightning and spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Thermal design",
+          "p": "Die-cast housing for excellent heat dissipation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "RF 30W",
+          "130-150lm/W",
+          ">0.9",
+          ">4KV",
+          "125*375*84"
+        ],
+        [
+          "RF 50W",
+          "130-150lm/W",
+          ">0.9",
+          ">6KV",
+          "140*427*84"
+        ],
+        [
+          "RF 100W",
+          "130-150lm/W",
+          ">0.9",
+          ">8KV",
+          "169*501*85"
+        ],
+        [
+          "RF 150W",
+          "130-150lm/W",
+          ">0.9",
+          ">8KV",
+          "200*575*86"
+        ],
+        [
+          "RF 200W",
+          "130-150lm/W",
+          ">0.9",
+          ">8KV",
+          "230*622*86"
+        ]
+      ]
+    },
+    {
+      "id": "RC02",
+      "category": "street-light",
+      "category_name": "Street Light",
+      "title": "RC02 Street Light",
+      "image": "assets/products/RC02.png",
+      "lead": "Grid-tied LED street light with professional driver, precision road optics and strong thermal management for highways and urban roads.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "Road optics",
+          "p": "Uniform illumination across road classes."
+        },
+        {
+          "ic": "bolt",
+          "h": "Professional driver",
+          "p": "High PF, stable and long lasting."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD protects against lightning and spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Thermal design",
+          "p": "Die-cast housing for excellent heat dissipation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "RC02 50W",
+          "110-130lm/W",
+          ">0.9",
+          ">4KV",
+          "120*457*85"
+        ],
+        [
+          "RC02 100W",
+          "110-130lm/W",
+          ">0.9",
+          ">6KV",
+          "144*527*85"
+        ],
+        [
+          "RC02 150W",
+          "110-130lm/W",
+          ">0.9",
+          ">8KV",
+          "174*618*85"
+        ],
+        [
+          "RC02 200W",
+          "110-130lm/W",
+          ">0.9",
+          ">8KV",
+          "193*653*86"
+        ]
+      ]
+    },
+    {
+      "id": "RL-G",
+      "category": "street-light",
+      "category_name": "Street Light",
+      "title": "RL-G Street Light",
+      "image": "assets/products/RL-G.png",
+      "lead": "Grid-tied LED street light with professional driver, precision road optics and strong thermal management for highways and urban roads.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "Road optics",
+          "p": "Uniform illumination across road classes."
+        },
+        {
+          "ic": "bolt",
+          "h": "Professional driver",
+          "p": "High PF, stable and long lasting."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD protects against lightning and spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Thermal design",
+          "p": "Die-cast housing for excellent heat dissipation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "RL-G 50W",
+          "110-130lm/W",
+          ">0.9",
+          ">2KV",
+          "Ø60*125.5*364*67"
+        ],
+        [
+          "RL-G 100W",
+          "110-130lm/W",
+          ">0.9",
+          ">4KV",
+          "Ø50*151.6*398*67"
+        ],
+        [
+          "RL-G 150W",
+          "110-130lm/W",
+          ">0.9",
+          ">6KV",
+          "Ø60*186.5*483*84"
+        ],
+        [
+          "RL-G 200W",
+          "110-130lm/W",
+          ">0.9",
+          ">8KV",
+          "Ø60*212.4*553*84"
+        ]
+      ]
+    },
+    {
+      "id": "RX02-B",
+      "category": "street-light",
+      "category_name": "Street Light",
+      "title": "RX02-B Street Light",
+      "image": "assets/products/RX02-B.png",
+      "lead": "Grid-tied LED street light with professional driver, precision road optics and strong thermal management for highways and urban roads.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "Road optics",
+          "p": "Uniform illumination across road classes."
+        },
+        {
+          "ic": "bolt",
+          "h": "Professional driver",
+          "p": "High PF, stable and long lasting."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD protects against lightning and spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Thermal design",
+          "p": "Die-cast housing for excellent heat dissipation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "RX02-B 50W",
+          "90-100/120-130lm/W",
+          ">0.9",
+          ">4KV",
+          "154*398*85"
+        ],
+        [
+          "RX02-B 100W",
+          "90-100/120-130lm/W",
+          ">0.9",
+          ">6KV",
+          "196*498*85"
+        ],
+        [
+          "RX02-B 150W",
+          "90-100/120-130lm/W",
+          ">0.9",
+          ">8KV",
+          "214*540*85"
+        ],
+        [
+          "RX02-B 200W",
+          "90-100/120-130lm/W",
+          ">0.9",
+          ">8KV",
+          "235*607*85"
+        ]
+      ]
+    },
+    {
+      "id": "RX-H03",
+      "category": "street-light",
+      "category_name": "Street Light",
+      "title": "RX-H03 Street Light",
+      "image": "assets/products/RX-H03.png",
+      "lead": "Grid-tied LED street light with professional driver, precision road optics and strong thermal management for highways and urban roads.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "Road optics",
+          "p": "Uniform illumination across road classes."
+        },
+        {
+          "ic": "bolt",
+          "h": "Professional driver",
+          "p": "High PF, stable and long lasting."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD protects against lightning and spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Thermal design",
+          "p": "Die-cast housing for excellent heat dissipation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "RX-H03 50W",
+          "130-160lm/W",
+          ">0.9",
+          ">4KV",
+          "457*178*75"
+        ],
+        [
+          "RX-H03 100W",
+          "130-160lm/W",
+          ">0.9",
+          ">6KV",
+          "522*194*75"
+        ],
+        [
+          "RX-H03 150W",
+          "130-160lm/W",
+          ">0.9",
+          ">8KV",
+          "569*240*74"
+        ],
+        [
+          "RX-H03 200W",
+          "130-160lm/W",
+          ">0.9",
+          ">8KV",
+          "639*241*74"
+        ],
+        [
+          "RX-H03 300W",
+          "130-160lm/W",
+          ">0.9",
+          ">8KV",
+          "727*296*76"
+        ]
+      ]
+    },
+    {
+      "id": "RX-H02",
+      "category": "street-light",
+      "category_name": "Street Light",
+      "title": "RX-H02 Street Light",
+      "image": "assets/products/RX-H02.png",
+      "lead": "Grid-tied LED street light with professional driver, precision road optics and strong thermal management for highways and urban roads.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "Road optics",
+          "p": "Uniform illumination across road classes."
+        },
+        {
+          "ic": "bolt",
+          "h": "Professional driver",
+          "p": "High PF, stable and long lasting."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD protects against lightning and spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Thermal design",
+          "p": "Die-cast housing for excellent heat dissipation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "RX-H02 50W",
+          "140-155lm/W",
+          ">0.9",
+          ">4KV",
+          "Ø60*470*198*75"
+        ],
+        [
+          "RX-H02 100W",
+          "140-155lm/W",
+          ">0.9",
+          ">6KV",
+          "Ø60*553*241*74"
+        ],
+        [
+          "RX-H02 150W",
+          "140-155lm/W",
+          ">0.9",
+          ">8KV",
+          "Ø60*615*286*74"
+        ],
+        [
+          "RX-H02 200W",
+          "140-155lm/W",
+          ">0.9",
+          ">8KV",
+          "Ø60*700*293*76"
+        ]
+      ]
+    },
+    {
+      "id": "RM",
+      "category": "street-light",
+      "category_name": "Street Light",
+      "title": "RM Street Light",
+      "image": "assets/products/RM.png",
+      "lead": "Grid-tied LED street light with professional driver, precision road optics and strong thermal management for highways and urban roads.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "Road optics",
+          "p": "Uniform illumination across road classes."
+        },
+        {
+          "ic": "bolt",
+          "h": "Professional driver",
+          "p": "High PF, stable and long lasting."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD protects against lightning and spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Thermal design",
+          "p": "Die-cast housing for excellent heat dissipation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "RM 50W",
+          "130-150lm/W",
+          ">0.9",
+          ">2KV",
+          "161*389*84"
+        ],
+        [
+          "RM 100W",
+          "130-150lm/W",
+          ">0.9",
+          ">4KV",
+          "186*475*84"
+        ],
+        [
+          "RM 150W",
+          "130-150lm/W",
+          ">0.9",
+          ">6KV",
+          "202*256*84"
+        ],
+        [
+          "RM 200W",
+          "130-150lm/W",
+          ">0.9",
+          ">8KV",
+          "226*569*84"
+        ]
+      ]
+    },
+    {
+      "id": "R180",
+      "category": "street-light",
+      "category_name": "Street Light",
+      "title": "R180 Street Light",
+      "image": "assets/products/R180.png",
+      "lead": "Grid-tied LED street light with professional driver, precision road optics and strong thermal management for highways and urban roads.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "Road optics",
+          "p": "Uniform illumination across road classes."
+        },
+        {
+          "ic": "bolt",
+          "h": "Professional driver",
+          "p": "High PF, stable and long lasting."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD protects against lightning and spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Thermal design",
+          "p": "Die-cast housing for excellent heat dissipation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "R180-50W",
+          "180lm/W",
+          ">0.9",
+          ">4KV",
+          "170*315*56"
+        ],
+        [
+          "R180-100W",
+          "180lm/W",
+          ">0.9",
+          ">6KV",
+          "230*425*56.3"
+        ],
+        [
+          "R180-150W",
+          "180lm/W",
+          ">0.9",
+          ">8KV",
+          "250*455*61"
+        ],
+        [
+          "R180-200W",
+          "180lm/W",
+          ">0.9",
+          ">8KV",
+          "770*500*61"
+        ]
+      ]
+    },
+    {
+      "id": "RA",
+      "category": "street-light",
+      "category_name": "Street Light",
+      "title": "RA Street Light",
+      "image": "assets/products/RA.png",
+      "lead": "Grid-tied LED street light with professional driver, precision road optics and strong thermal management for highways and urban roads.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "Road optics",
+          "p": "Uniform illumination across road classes."
+        },
+        {
+          "ic": "bolt",
+          "h": "Professional driver",
+          "p": "High PF, stable and long lasting."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD protects against lightning and spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Thermal design",
+          "p": "Die-cast housing for excellent heat dissipation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "RA30W",
+          "100-130lm/W",
+          ">0.9",
+          ">2KV",
+          "108*424.3*76"
+        ],
+        [
+          "RA 50W",
+          "100-130lm/W",
+          ">0.9",
+          ">4KV",
+          "108*507.5*76"
+        ],
+        [
+          "RA 100W",
+          "100-130lm/W",
+          ">0.9",
+          ">6KV",
+          "108*591.4*76"
+        ]
+      ]
+    },
+    {
+      "id": "RE-M",
+      "category": "street-light",
+      "category_name": "Street Light",
+      "title": "RE-M Street Light",
+      "image": "assets/products/RE-M.png",
+      "lead": "Grid-tied LED street light with professional driver, precision road optics and strong thermal management for highways and urban roads.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "Road optics",
+          "p": "Uniform illumination across road classes."
+        },
+        {
+          "ic": "bolt",
+          "h": "Professional driver",
+          "p": "High PF, stable and long lasting."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD protects against lightning and spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Thermal design",
+          "p": "Die-cast housing for excellent heat dissipation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "RE-M 30W",
+          "90-110lm/W",
+          ">0.9",
+          ">2KV",
+          "270*112*44"
+        ],
+        [
+          "RE-M 50W",
+          "90-110lm/W",
+          ">0.9",
+          ">4KV",
+          "317*132*45"
+        ],
+        [
+          "RE-M 100W",
+          "90-110lm/W",
+          ">0.9",
+          ">6KV",
+          "373*155*42"
+        ]
+      ]
+    },
+    {
+      "id": "RX-H",
+      "category": "street-light",
+      "category_name": "Street Light",
+      "title": "RX-H Street Light",
+      "image": "assets/products/RX-H.png",
+      "lead": "Grid-tied LED street light with professional driver, precision road optics and strong thermal management for highways and urban roads.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "Road optics",
+          "p": "Uniform illumination across road classes."
+        },
+        {
+          "ic": "bolt",
+          "h": "Professional driver",
+          "p": "High PF, stable and long lasting."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD protects against lightning and spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Thermal design",
+          "p": "Die-cast housing for excellent heat dissipation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "RX-H 50W",
+          "130-150lm/W",
+          ">0.9",
+          ">4KV",
+          "Ø60*444*160*75"
+        ],
+        [
+          "RX-H 100W",
+          "130-150lm/W",
+          ">0.9",
+          ">6KV",
+          "Ø60*548*206*76"
+        ],
+        [
+          "RX-H 150W",
+          "130-150lm/W",
+          ">0.9",
+          ">8KV",
+          "Ø60*636*248*76"
+        ],
+        [
+          "RX-H 200W",
+          "130-150lm/W",
+          ">0.9",
+          ">8KV",
+          "Ø60*738*275*76"
+        ]
+      ]
+    },
+    {
+      "id": "RH",
+      "category": "street-light",
+      "category_name": "Street Light",
+      "title": "RH Street Light",
+      "image": "assets/products/RH.png",
+      "lead": "Grid-tied LED street light with professional driver, precision road optics and strong thermal management for highways and urban roads.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "Road optics",
+          "p": "Uniform illumination across road classes."
+        },
+        {
+          "ic": "bolt",
+          "h": "Professional driver",
+          "p": "High PF, stable and long lasting."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD protects against lightning and spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Thermal design",
+          "p": "Die-cast housing for excellent heat dissipation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "RH 50W",
+          "130-150lm/W",
+          ">0.9",
+          ">4KV",
+          "Ø63*210*535*108"
+        ],
+        [
+          "RH 100W",
+          "130-150lm/W",
+          ">0.9",
+          ">6KV",
+          "Ø63*265*605*108"
+        ],
+        [
+          "RH 150W",
+          "130-150lm/W",
+          ">0.9",
+          ">8KV",
+          "Ø63*265*710*108"
+        ],
+        [
+          "RH 200W",
+          "130-150lm/W",
+          ">0.9",
+          ">8KV",
+          "Ø63*280*760*108"
+        ]
+      ]
+    },
+    {
+      "id": "RE-P",
+      "category": "street-light",
+      "category_name": "Street Light",
+      "title": "RE-P Street Light",
+      "image": "assets/products/RE-P.png",
+      "lead": "Grid-tied LED street light with professional driver, precision road optics and strong thermal management for highways and urban roads.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "Road optics",
+          "p": "Uniform illumination across road classes."
+        },
+        {
+          "ic": "bolt",
+          "h": "Professional driver",
+          "p": "High PF, stable and long lasting."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD protects against lightning and spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Thermal design",
+          "p": "Die-cast housing for excellent heat dissipation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "RE-P 30W",
+          "100-130lm/W",
+          ">0.9",
+          ">2KV",
+          "110.6*297*43.2"
+        ],
+        [
+          "RE-P 50W",
+          "100-130lm/W",
+          ">0.9",
+          ">4KV",
+          "130.3*336*43.2"
+        ],
+        [
+          "RE-P 100W",
+          "100-130lm/W",
+          ">0.9",
+          ">6KV",
+          "153.7*400.2*43.2"
+        ],
+        [
+          "RE-P 150W",
+          "100-130lm/W",
+          ">0.9",
+          ">8KV",
+          "181*453.2*43.2"
+        ],
+        [
+          "RE-P 200W",
+          "100-130lm/W",
+          ">0.9",
+          ">8KV",
+          "202.3*512.3*43.2"
+        ]
+      ]
+    },
+    {
+      "id": "RL02",
+      "category": "street-light",
+      "category_name": "Street Light",
+      "title": "RL02 Street Light",
+      "image": "assets/products/RL02.png",
+      "lead": "Grid-tied LED street light with professional driver, precision road optics and strong thermal management for highways and urban roads.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "Road optics",
+          "p": "Uniform illumination across road classes."
+        },
+        {
+          "ic": "bolt",
+          "h": "Professional driver",
+          "p": "High PF, stable and long lasting."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD protects against lightning and spikes."
+        },
+        {
+          "ic": "ruler",
+          "h": "Thermal design",
+          "p": "Die-cast housing for excellent heat dissipation."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "RL02 30W",
+          "95-105/120-130lm/W",
+          ">0.9",
+          ">2KV",
+          "Ø60*125.5*364*67"
+        ],
+        [
+          "RL02 50W",
+          "95-105/120-130lm/W",
+          ">0.9",
+          ">4KV",
+          "Ø50*151.6*398*67"
+        ],
+        [
+          "RL02 100W",
+          "95-105/120-130lm/W",
+          ">0.9",
+          ">6KV",
+          "Ø60*186.5*483*84"
+        ],
+        [
+          "RL02 150W",
+          "95-105/120-130lm/W",
+          ">0.9",
+          ">8KV",
+          "Ø60*212.4*553*84"
+        ],
+        [
+          "RL02 200W",
+          "95-105/120-130lm/W",
+          ">0.9",
+          ">8KV",
+          "Ø62*235.8*611*83"
+        ]
+      ]
+    },
+    {
+      "id": "TT-D",
+      "category": "garden-light",
+      "category_name": "Garden Light",
+      "title": "TT-D Garden Light",
+      "image": "assets/products/TT-D.png",
+      "lead": "Solar garden and pathway light with automatic dusk activation and elegant styling, for landscapes, lawns and walkways.",
+      "features": [
+        {
+          "ic": "panel",
+          "h": "Integrated solar panel",
+          "p": "Charges through the day, no wiring needed."
+        },
+        {
+          "ic": "sensor",
+          "h": "Automatic sensor",
+          "p": "Turns on at dusk and off at dawn."
+        },
+        {
+          "ic": "bulb",
+          "h": "Soft even light",
+          "p": "Comfortable, glare-free illumination."
+        },
+        {
+          "ic": "shield",
+          "h": "Weatherproof",
+          "p": "Built to withstand rain and outdoor use."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TT-D",
+          "3.2V 20AH",
+          "25W",
+          "3500lm",
+          "2800lm",
+          "Developing"
+        ],
+        [
+          "TT-D",
+          "3.2V 24AH",
+          "25W",
+          "4100lm",
+          "3200lm",
+          "Developing"
+        ]
+      ]
+    },
+    {
+      "id": "TT-A",
+      "category": "garden-light",
+      "category_name": "Garden Light",
+      "title": "TT-A Garden Light",
+      "image": "assets/products/TT-A.png",
+      "lead": "Solar garden and pathway light with automatic dusk activation and elegant styling, for landscapes, lawns and walkways.",
+      "features": [
+        {
+          "ic": "panel",
+          "h": "Integrated solar panel",
+          "p": "Charges through the day, no wiring needed."
+        },
+        {
+          "ic": "sensor",
+          "h": "Automatic sensor",
+          "p": "Turns on at dusk and off at dawn."
+        },
+        {
+          "ic": "bulb",
+          "h": "Soft even light",
+          "p": "Comfortable, glare-free illumination."
+        },
+        {
+          "ic": "shield",
+          "h": "Weatherproof",
+          "p": "Built to withstand rain and outdoor use."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TTA-A",
+          "24AH",
+          "25W",
+          "3500lm",
+          "2800lm",
+          "Ø501*169.8"
+        ],
+        [
+          "TTA-A",
+          "28AH",
+          "25W",
+          "4100lm",
+          "3200lm",
+          "Ø501*169.8"
+        ],
+        [
+          "TTA-B",
+          "30AH",
+          "30W",
+          "4800lm",
+          "3600lm",
+          "Ø624*184.3"
+        ],
+        [
+          "TTA-B",
+          "40AH",
+          "40W",
+          "6000lm",
+          "4500lm",
+          "Ø624*184.3"
+        ],
+        [
+          "TTA-B",
+          "48AH",
+          "42W",
+          "6400lm",
+          "4800lm",
+          "Ø624*184.3"
+        ]
+      ]
+    },
+    {
+      "id": "AT-A",
+      "category": "garden-light",
+      "category_name": "Garden Light",
+      "title": "AT-A Garden Light",
+      "image": "assets/products/AT-A.png",
+      "lead": "Solar garden and pathway light with automatic dusk activation and elegant styling, for landscapes, lawns and walkways.",
+      "features": [
+        {
+          "ic": "panel",
+          "h": "Integrated solar panel",
+          "p": "Charges through the day, no wiring needed."
+        },
+        {
+          "ic": "sensor",
+          "h": "Automatic sensor",
+          "p": "Turns on at dusk and off at dawn."
+        },
+        {
+          "ic": "bulb",
+          "h": "Soft even light",
+          "p": "Comfortable, glare-free illumination."
+        },
+        {
+          "ic": "shield",
+          "h": "Weatherproof",
+          "p": "Built to withstand rain and outdoor use."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "ATA-80W",
+          "130-140lm/W",
+          ">0.9",
+          ">6KV",
+          "Ø381.7*116.5"
+        ],
+        [
+          "ATA-100W",
+          "130-140lm/W",
+          ">0.9",
+          ">6KV",
+          "Ø381.7*116.5"
+        ],
+        [
+          "ATA-120W",
+          "130-140lm/W",
+          ">0.9",
+          ">6KV",
+          "Ø381.7*116.5"
+        ]
+      ]
+    },
+    {
+      "id": "TB02",
+      "category": "garden-light",
+      "category_name": "Garden Light",
+      "title": "TB02 Garden Light",
+      "image": "assets/products/TB02.png",
+      "lead": "Solar garden and pathway light with automatic dusk activation and elegant styling, for landscapes, lawns and walkways.",
+      "features": [
+        {
+          "ic": "panel",
+          "h": "Integrated solar panel",
+          "p": "Charges through the day, no wiring needed."
+        },
+        {
+          "ic": "sensor",
+          "h": "Automatic sensor",
+          "p": "Turns on at dusk and off at dawn."
+        },
+        {
+          "ic": "bulb",
+          "h": "Soft even light",
+          "p": "Comfortable, glare-free illumination."
+        },
+        {
+          "ic": "shield",
+          "h": "Weatherproof",
+          "p": "Built to withstand rain and outdoor use."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TB02-A",
+          "4AH",
+          "4W",
+          "680lm",
+          "480lm",
+          "Ø260*279"
+        ],
+        [
+          "TB02-RGB",
+          "4AH",
+          "4W",
+          "680lm",
+          "480lm",
+          "Ø260*279"
+        ]
+      ]
+    },
+    {
+      "id": "TK13",
+      "category": "garden-light",
+      "category_name": "Garden Light",
+      "title": "TK13 Garden Light",
+      "image": "assets/products/TK13.png",
+      "lead": "Solar garden and pathway light with automatic dusk activation and elegant styling, for landscapes, lawns and walkways.",
+      "features": [
+        {
+          "ic": "panel",
+          "h": "Integrated solar panel",
+          "p": "Charges through the day, no wiring needed."
+        },
+        {
+          "ic": "sensor",
+          "h": "Automatic sensor",
+          "p": "Turns on at dusk and off at dawn."
+        },
+        {
+          "ic": "bulb",
+          "h": "Soft even light",
+          "p": "Comfortable, glare-free illumination."
+        },
+        {
+          "ic": "shield",
+          "h": "Weatherproof",
+          "p": "Built to withstand rain and outdoor use."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TK-13-A",
+          "2AH",
+          "6V/1.5W",
+          "360lm",
+          "260lm",
+          "143*98*45"
+        ],
+        [
+          "TK-13-B",
+          "2.5AH",
+          "6V/2W",
+          "450lm",
+          "380lm",
+          "194*98*45"
+        ]
+      ]
+    },
+    {
+      "id": "TK-N3",
+      "category": "garden-light",
+      "category_name": "Garden Light",
+      "title": "TK-N3 Garden Light",
+      "image": "assets/products/TK-N3.png",
+      "lead": "Solar garden and pathway light with automatic dusk activation and elegant styling, for landscapes, lawns and walkways.",
+      "features": [
+        {
+          "ic": "panel",
+          "h": "Integrated solar panel",
+          "p": "Charges through the day, no wiring needed."
+        },
+        {
+          "ic": "sensor",
+          "h": "Automatic sensor",
+          "p": "Turns on at dusk and off at dawn."
+        },
+        {
+          "ic": "bulb",
+          "h": "Soft even light",
+          "p": "Comfortable, glare-free illumination."
+        },
+        {
+          "ic": "shield",
+          "h": "Weatherproof",
+          "p": "Built to withstand rain and outdoor use."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Battery",
+        "Solar Panel",
+        "PH",
+        "MH",
+        "Size"
+      ],
+      "rows": [
+        [
+          "TK-N3",
+          "2AH",
+          "2.5W",
+          "500lm",
+          "300lm",
+          "194*168*81"
+        ],
+        [
+          "TK-N3",
+          "4AH",
+          "4W",
+          "1000lm",
+          "500lm",
+          "194*168*81"
+        ]
+      ]
+    },
+    {
+      "id": "HB-F1",
+      "category": "high-bay",
+      "category_name": "High Bay Light",
+      "title": "HB-F1 High Bay Light",
+      "image": "assets/products/HB-F1.png",
+      "lead": "LED high bay light with wide, uniform beam and efficient thermal design, for factories, warehouses, workshops and supermarkets.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen output",
+          "p": "Wide, even coverage for high spaces."
+        },
+        {
+          "ic": "factory",
+          "h": "Warehouse ready",
+          "p": "Ideal for high-bay indoor environments."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD protects the driver and LEDs."
+        },
+        {
+          "ic": "bolt",
+          "h": "High efficiency",
+          "p": "High PF and high efficacy chips."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "HB-F1 1",
+          "180lm/W",
+          ">0.9",
+          ">6KV",
+          "Ø313*148"
+        ],
+        [
+          "HB-F1 2",
+          "180lm/W",
+          ">0.9",
+          ">6KV",
+          "Ø313*148"
+        ]
+      ]
+    },
+    {
+      "id": "HB-F2",
+      "category": "high-bay",
+      "category_name": "High Bay Light",
+      "title": "HB-F2 High Bay Light",
+      "image": "assets/products/HB-F2.png",
+      "lead": "LED high bay light with wide, uniform beam and efficient thermal design, for factories, warehouses, workshops and supermarkets.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen output",
+          "p": "Wide, even coverage for high spaces."
+        },
+        {
+          "ic": "factory",
+          "h": "Warehouse ready",
+          "p": "Ideal for high-bay indoor environments."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD protects the driver and LEDs."
+        },
+        {
+          "ic": "bolt",
+          "h": "High efficiency",
+          "p": "High PF and high efficacy chips."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "HB-F2 1",
+          "180lm/W",
+          ">0.9",
+          ">6KV",
+          "Ø320*153"
+        ]
+      ]
+    },
+    {
+      "id": "HB-F3",
+      "category": "high-bay",
+      "category_name": "High Bay Light",
+      "title": "HB-F3 High Bay Light",
+      "image": "assets/products/HB-F3.png",
+      "lead": "LED high bay light with wide, uniform beam and efficient thermal design, for factories, warehouses, workshops and supermarkets.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen output",
+          "p": "Wide, even coverage for high spaces."
+        },
+        {
+          "ic": "factory",
+          "h": "Warehouse ready",
+          "p": "Ideal for high-bay indoor environments."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD protects the driver and LEDs."
+        },
+        {
+          "ic": "bolt",
+          "h": "High efficiency",
+          "p": "High PF and high efficacy chips."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "HB-F3 1",
+          "180lm/W",
+          ">0.9",
+          ">8KV",
+          "Ø320*155"
+        ]
+      ]
+    },
+    {
+      "id": "HB-F5",
+      "category": "high-bay",
+      "category_name": "High Bay Light",
+      "title": "HB-F5 High Bay Light",
+      "image": "assets/products/HB-F5.png",
+      "lead": "LED high bay light with wide, uniform beam and efficient thermal design, for factories, warehouses, workshops and supermarkets.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen output",
+          "p": "Wide, even coverage for high spaces."
+        },
+        {
+          "ic": "factory",
+          "h": "Warehouse ready",
+          "p": "Ideal for high-bay indoor environments."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD protects the driver and LEDs."
+        },
+        {
+          "ic": "bolt",
+          "h": "High efficiency",
+          "p": "High PF and high efficacy chips."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "HB-F5-100W",
+          "180lm/W",
+          ">0.9",
+          ">8KV",
+          "Ø231*152"
+        ],
+        [
+          "HB-F5-150W",
+          "180lm/W",
+          ">0.9",
+          ">8KV",
+          "Ø284*156"
+        ],
+        [
+          "HB-F5-200W",
+          "180lm/W",
+          ">0.9",
+          ">8KV",
+          "Ø329*157"
+        ]
+      ]
+    },
+    {
+      "id": "HB-H03",
+      "category": "high-bay",
+      "category_name": "High Bay Light",
+      "title": "HB-H03 High Bay Light",
+      "image": "assets/products/HB-H03.png",
+      "lead": "LED high bay light with wide, uniform beam and efficient thermal design, for factories, warehouses, workshops and supermarkets.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen output",
+          "p": "Wide, even coverage for high spaces."
+        },
+        {
+          "ic": "factory",
+          "h": "Warehouse ready",
+          "p": "Ideal for high-bay indoor environments."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD protects the driver and LEDs."
+        },
+        {
+          "ic": "bolt",
+          "h": "High efficiency",
+          "p": "High PF and high efficacy chips."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "HB-H03 100W",
+          "130-150lm/W",
+          ">0.9",
+          ">6KV",
+          "Ø265*143"
+        ],
+        [
+          "HB-H03 150W",
+          "130-150lm/W",
+          ">0.9",
+          ">8KV",
+          "Ø294*148"
+        ],
+        [
+          "HB-H03 200W",
+          "130-150lm/W",
+          ">0.9",
+          ">8KV",
+          "Ø345*153"
+        ],
+        [
+          "HB-H03 300W",
+          "130-150lm/W",
+          ">0.9",
+          ">10KV",
+          "Ø394*158"
+        ]
+      ]
+    },
+    {
+      "id": "HB-H02",
+      "category": "high-bay",
+      "category_name": "High Bay Light",
+      "title": "HB-H02 High Bay Light",
+      "image": "assets/products/HB-H02.png",
+      "lead": "LED high bay light with wide, uniform beam and efficient thermal design, for factories, warehouses, workshops and supermarkets.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen output",
+          "p": "Wide, even coverage for high spaces."
+        },
+        {
+          "ic": "factory",
+          "h": "Warehouse ready",
+          "p": "Ideal for high-bay indoor environments."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD protects the driver and LEDs."
+        },
+        {
+          "ic": "bolt",
+          "h": "High efficiency",
+          "p": "High PF and high efficacy chips."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "HB-H02 100W",
+          "150-160lm/W",
+          ">0.9",
+          ">6KV",
+          "Ø273*173.5"
+        ],
+        [
+          "HB-H02 150W",
+          "150-160lm/W",
+          ">0.9",
+          ">8KV",
+          "Ø331*179"
+        ],
+        [
+          "HB-H02 200W",
+          "150-160lm/W",
+          ">0.9",
+          ">8KV",
+          "Ø363.9*182.6"
+        ]
+      ]
+    },
+    {
+      "id": "HB-H",
+      "category": "high-bay",
+      "category_name": "High Bay Light",
+      "title": "HB-H High Bay Light",
+      "image": "assets/products/HB-H.png",
+      "lead": "LED high bay light with wide, uniform beam and efficient thermal design, for factories, warehouses, workshops and supermarkets.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen output",
+          "p": "Wide, even coverage for high spaces."
+        },
+        {
+          "ic": "factory",
+          "h": "Warehouse ready",
+          "p": "Ideal for high-bay indoor environments."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD protects the driver and LEDs."
+        },
+        {
+          "ic": "bolt",
+          "h": "High efficiency",
+          "p": "High PF and high efficacy chips."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "HB-H02 100W",
+          "150-160lm/W",
+          ">0.9",
+          ">6KV",
+          "Ø273*173.5"
+        ],
+        [
+          "HB-H02 150W",
+          "150-160lm/W",
+          ">0.9",
+          ">8KV",
+          "Ø331*179"
+        ],
+        [
+          "HB-H02 200W",
+          "150-160lm/W",
+          ">0.9",
+          ">8KV",
+          "Ø363.9*182.6"
+        ],
+        [
+          "HB-H 300W",
+          "150-160lm/W",
+          ">0.9",
+          ">10KV",
+          "Ø373*152"
+        ]
+      ]
+    },
+    {
+      "id": "HE-H",
+      "category": "high-bay",
+      "category_name": "High Bay Light",
+      "title": "HE-H High Bay Light",
+      "image": "assets/products/HE-H.png",
+      "lead": "LED high bay light with wide, uniform beam and efficient thermal design, for factories, warehouses, workshops and supermarkets.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen output",
+          "p": "Wide, even coverage for high spaces."
+        },
+        {
+          "ic": "factory",
+          "h": "Warehouse ready",
+          "p": "Ideal for high-bay indoor environments."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD protects the driver and LEDs."
+        },
+        {
+          "ic": "bolt",
+          "h": "High efficiency",
+          "p": "High PF and high efficacy chips."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "HE-H 100W",
+          "90-100/130-140lm/W",
+          ">0.9",
+          ">6KV",
+          "Ø270*91"
+        ],
+        [
+          "HE-H 150W",
+          "90-100/130-140lm/W",
+          ">0.9",
+          ">8KV",
+          "Ø300*96.5"
+        ],
+        [
+          "HE-H 200W",
+          "90-100/130-140lm/W",
+          ">0.9",
+          ">8KV",
+          "Ø330*103"
+        ],
+        [
+          "HE-H 300W",
+          "90-100/130-140lm/W",
+          ">0.9",
+          ">10KV",
+          "Ø371.9*108.4"
+        ]
+      ]
+    },
+    {
+      "id": "HE-CC",
+      "category": "high-bay",
+      "category_name": "High Bay Light",
+      "title": "HE-CC High Bay Light",
+      "image": "assets/products/HE-CC.png",
+      "lead": "LED high bay light with wide, uniform beam and efficient thermal design, for factories, warehouses, workshops and supermarkets.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen output",
+          "p": "Wide, even coverage for high spaces."
+        },
+        {
+          "ic": "factory",
+          "h": "Warehouse ready",
+          "p": "Ideal for high-bay indoor environments."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD protects the driver and LEDs."
+        },
+        {
+          "ic": "bolt",
+          "h": "High efficiency",
+          "p": "High PF and high efficacy chips."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "HE-CC 100W",
+          "90-100/130-140lm/W",
+          ">0.9",
+          ">6KV",
+          "Ø270*91"
+        ],
+        [
+          "HE-CC 150W",
+          "90-100/130-140lm/W",
+          ">0.9",
+          ">8KV",
+          "Ø299*96.5"
+        ],
+        [
+          "HE-CC 200W",
+          "90-100/130-140lm/W",
+          ">0.9",
+          ">8KV",
+          "Ø330*103.2"
+        ],
+        [
+          "HE-CC 300W",
+          "90-100/130-140lm/W",
+          ">0.9",
+          ">10KV",
+          "Ø372*108.4"
+        ]
+      ]
+    },
+    {
+      "id": "HE-H02",
+      "category": "high-bay",
+      "category_name": "High Bay Light",
+      "title": "HE-H02 High Bay Light",
+      "image": "assets/products/HE-H02.png",
+      "lead": "LED high bay light with wide, uniform beam and efficient thermal design, for factories, warehouses, workshops and supermarkets.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen output",
+          "p": "Wide, even coverage for high spaces."
+        },
+        {
+          "ic": "factory",
+          "h": "Warehouse ready",
+          "p": "Ideal for high-bay indoor environments."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD protects the driver and LEDs."
+        },
+        {
+          "ic": "bolt",
+          "h": "High efficiency",
+          "p": "High PF and high efficacy chips."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "HE-H02 100W",
+          "90-100/130-140lm/W",
+          ">0.9",
+          ">4KV",
+          "Ø260*87"
+        ],
+        [
+          "HE-H02 150W",
+          "90-100/130-140lm/W",
+          ">0.9",
+          ">6KV",
+          "Ø285*88"
+        ],
+        [
+          "HE-H02 200W",
+          "90-100/130-140lm/W",
+          ">0.9",
+          ">8KV",
+          "Ø325*91"
+        ]
+      ]
+    },
+    {
+      "id": "HB03",
+      "category": "high-bay",
+      "category_name": "High Bay Light",
+      "title": "HB03 High Bay Light",
+      "image": "assets/products/HB03.png",
+      "lead": "LED high bay light with wide, uniform beam and efficient thermal design, for factories, warehouses, workshops and supermarkets.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen output",
+          "p": "Wide, even coverage for high spaces."
+        },
+        {
+          "ic": "factory",
+          "h": "Warehouse ready",
+          "p": "Ideal for high-bay indoor environments."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD protects the driver and LEDs."
+        },
+        {
+          "ic": "bolt",
+          "h": "High efficiency",
+          "p": "High PF and high efficacy chips."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "HB03 100W",
+          "90-100/120-130lm/W",
+          ">0.9",
+          ">6KV",
+          "Ø263*86"
+        ],
+        [
+          "HB03 150W",
+          "90-100/120-130lm/W",
+          ">0.9",
+          ">8KV",
+          "Ø321*94"
+        ],
+        [
+          "HB03 200W",
+          "90-100/120-130lm/W",
+          ">0.9",
+          ">8KV",
+          "Ø363*95"
+        ]
+      ]
+    },
+    {
+      "id": "HB03-2",
+      "category": "high-bay",
+      "category_name": "High Bay Light",
+      "title": "HB03-2 High Bay Light",
+      "image": "assets/products/HB03-2.png",
+      "lead": "LED high bay light with wide, uniform beam and efficient thermal design, for factories, warehouses, workshops and supermarkets.",
+      "features": [
+        {
+          "ic": "bulb",
+          "h": "High lumen output",
+          "p": "Wide, even coverage for high spaces."
+        },
+        {
+          "ic": "factory",
+          "h": "Warehouse ready",
+          "p": "Ideal for high-bay indoor environments."
+        },
+        {
+          "ic": "shield",
+          "h": "Surge protection",
+          "p": "SPD protects the driver and LEDs."
+        },
+        {
+          "ic": "bolt",
+          "h": "High efficiency",
+          "p": "High PF and high efficacy chips."
+        }
+      ],
+      "columns": [
+        "Model",
+        "Luminous",
+        "Power factor",
+        "SPD",
+        "Size"
+      ],
+      "rows": [
+        [
+          "HB03-2 100W",
+          "90-100/120-130lm/W",
+          ">0.9",
+          ">6KV",
+          "Ø270*102"
+        ],
+        [
+          "HB03-2 150W",
+          "90-100/120-130lm/W",
+          ">0.9",
+          ">8KV",
+          "Ø300*104"
+        ],
+        [
+          "HB03-2 200W",
+          "90-100/120-130lm/W",
+          ">0.9",
+          ">8KV",
+          "Ø330*105"
+        ],
+        [
+          "HB03-2 300W",
+          "90-100/120-130lm/W",
+          ">0.9",
+          ">8KV",
+          "Ø387*107"
+        ]
+      ]
+    }
+  ]
+}

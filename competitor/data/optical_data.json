@@ -1,0 +1,962 @@
+{
+  "source": "KCD CATALOGUE-2026III Copy.pdf (parsed optical data)",
+  "note": "optical_type and beam_angle are catalogue values; empty optical_type means the catalogue does not state it.",
+  "series": {
+    "TK-T1": {
+      "optical_type": "lens",
+      "beam_angle": 120,
+      "beam_angles": [
+        120
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TK20": {
+      "optical_type": "lens",
+      "beam_angle": 120,
+      "beam_angles": [
+        120
+      ],
+      "efficiency": 93,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TK20-H": {
+      "optical_type": "glass",
+      "beam_angle": 120,
+      "beam_angles": [
+        120
+      ],
+      "efficiency": 93,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TK09-H": {
+      "optical_type": "glass",
+      "beam_angle": 120,
+      "beam_angles": [
+        120
+      ],
+      "efficiency": 93,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TK01-H": {
+      "optical_type": "glass",
+      "beam_angle": 120,
+      "beam_angles": [
+        120
+      ],
+      "efficiency": 93,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TK-C5": {
+      "optical_type": "lens",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TK-C3": {
+      "optical_type": "lens",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TK-C2": {
+      "optical_type": "lens",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TK-C1": {
+      "optical_type": "lens",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TK10-B": {
+      "optical_type": "glass",
+      "beam_angle": 120,
+      "beam_angles": [
+        120
+      ],
+      "efficiency": 93,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TK-EL": {
+      "optical_type": "glass",
+      "beam_angle": 90,
+      "beam_angles": [
+        120,
+        90
+      ],
+      "efficiency": 93,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TK-E": {
+      "optical_type": "glass",
+      "beam_angle": 90,
+      "beam_angles": [
+        120,
+        90
+      ],
+      "efficiency": 93,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TK-LT01": {
+      "optical_type": "glass",
+      "beam_angle": 120,
+      "beam_angles": [
+        120
+      ],
+      "efficiency": 93,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TK-LT02": {
+      "optical_type": "glass",
+      "beam_angle": 120,
+      "beam_angles": [
+        120
+      ],
+      "efficiency": 93,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TK-N": {
+      "optical_type": "lens",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TK03-P": {
+      "optical_type": "lens",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TK08": {
+      "optical_type": "lens",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TK-M": {
+      "optical_type": "lens",
+      "beam_angle": 90,
+      "beam_angles": [
+        90,
+        120
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TK02-H": {
+      "optical_type": "lens",
+      "beam_angle": 90,
+      "beam_angles": [
+        90,
+        120
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TG-E": {
+      "optical_type": "lens",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TG05": {
+      "optical_type": "lens",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TG01": {
+      "optical_type": "lens",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TR-R1": {
+      "optical_type": "lens",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TR-R2": {
+      "optical_type": "lens",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TR-TS03": {
+      "optical_type": "lens",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TR-ES-H": {
+      "optical_type": "lens",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TR-ES": {
+      "optical_type": "lens",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TR-ES-M": {
+      "optical_type": "lens",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TR-ES03": {
+      "optical_type": "lens",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TR-VS": {
+      "optical_type": "lens",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TR-ES02": {
+      "optical_type": "lens",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TR-ES-P": {
+      "optical_type": "lens",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TR-HS": {
+      "optical_type": "lens",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TR-TS": {
+      "optical_type": "lens",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TR-MS": {
+      "optical_type": "lens",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TR-LS": {
+      "optical_type": "lens",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TR-K1": {
+      "optical_type": "lens",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TR-LT": {
+      "optical_type": "lens",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TR-K3": {
+      "optical_type": "lens",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TR10": {
+      "optical_type": "lens",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TR86": {
+      "optical_type": "lens",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "IK06-EC": {
+      "optical_type": "",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": null,
+      "transmittance": 94,
+      "source": "catalogue"
+    },
+    "BK06": {
+      "optical_type": "",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": null,
+      "transmittance": 94,
+      "source": "catalogue"
+    },
+    "BK10": {
+      "optical_type": "",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": null,
+      "transmittance": 85,
+      "source": "catalogue"
+    },
+    "IK10": {
+      "optical_type": "",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": null,
+      "transmittance": 85,
+      "source": "catalogue"
+    },
+    "IK05": {
+      "optical_type": "",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": null,
+      "transmittance": 94,
+      "source": "catalogue"
+    },
+    "BK05": {
+      "optical_type": "",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": null,
+      "transmittance": 94,
+      "source": "catalogue"
+    },
+    "EK05-ZC": {
+      "optical_type": "",
+      "beam_angle": 120,
+      "beam_angles": [
+        120
+      ],
+      "efficiency": null,
+      "transmittance": 85,
+      "source": "catalogue"
+    },
+    "EK05-ZS": {
+      "optical_type": "",
+      "beam_angle": 120,
+      "beam_angles": [
+        120
+      ],
+      "efficiency": null,
+      "transmittance": 85,
+      "source": "catalogue"
+    },
+    "EK05": {
+      "optical_type": "",
+      "beam_angle": 120,
+      "beam_angles": [
+        120
+      ],
+      "efficiency": null,
+      "transmittance": 85,
+      "source": "catalogue"
+    },
+    "EK05-EC": {
+      "optical_type": "",
+      "beam_angle": 120,
+      "beam_angles": [
+        120
+      ],
+      "efficiency": null,
+      "transmittance": 85,
+      "source": "catalogue"
+    },
+    "EK05-ES": {
+      "optical_type": "",
+      "beam_angle": 120,
+      "beam_angles": [
+        120
+      ],
+      "efficiency": null,
+      "transmittance": 85,
+      "source": "catalogue"
+    },
+    "EK05-E": {
+      "optical_type": "",
+      "beam_angle": 120,
+      "beam_angles": [
+        120
+      ],
+      "efficiency": null,
+      "transmittance": 85,
+      "source": "catalogue"
+    },
+    "IK03-E2": {
+      "optical_type": "",
+      "beam_angle": 90,
+      "beam_angles": [
+        120,
+        90
+      ],
+      "efficiency": null,
+      "transmittance": 85,
+      "source": "catalogue"
+    },
+    "IK03-EC": {
+      "optical_type": "",
+      "beam_angle": 90,
+      "beam_angles": [
+        120,
+        90
+      ],
+      "efficiency": null,
+      "transmittance": 85,
+      "source": "catalogue"
+    },
+    "EK02-2": {
+      "optical_type": "",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": null,
+      "transmittance": 85,
+      "source": "catalogue"
+    },
+    "EK06": {
+      "optical_type": "",
+      "beam_angle": 120,
+      "beam_angles": [
+        120
+      ],
+      "efficiency": null,
+      "transmittance": 85,
+      "source": "catalogue"
+    },
+    "GK-P": {
+      "optical_type": "",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": null,
+      "transmittance": 85,
+      "source": "catalogue"
+    },
+    "GK-E": {
+      "optical_type": "",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": null,
+      "transmittance": 85,
+      "source": "catalogue"
+    },
+    "EK03": {
+      "optical_type": "",
+      "beam_angle": 120,
+      "beam_angles": [
+        160,
+        120
+      ],
+      "efficiency": null,
+      "transmittance": 85,
+      "source": "catalogue"
+    },
+    "AK02": {
+      "optical_type": "",
+      "beam_angle": 120,
+      "beam_angles": [
+        160,
+        120
+      ],
+      "efficiency": null,
+      "transmittance": 85,
+      "source": "catalogue"
+    },
+    "RH02": {
+      "optical_type": "",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": null,
+      "transmittance": 94,
+      "source": "catalogue"
+    },
+    "RF": {
+      "optical_type": "",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": null,
+      "transmittance": 94,
+      "source": "catalogue"
+    },
+    "RC02": {
+      "optical_type": "",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": null,
+      "transmittance": 94,
+      "source": "catalogue"
+    },
+    "RL-G": {
+      "optical_type": "",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": null,
+      "transmittance": 94,
+      "source": "catalogue"
+    },
+    "RX02-B": {
+      "optical_type": "",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": null,
+      "transmittance": 94,
+      "source": "catalogue"
+    },
+    "RX-H03": {
+      "optical_type": "",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": null,
+      "transmittance": 94,
+      "source": "catalogue"
+    },
+    "RX-H02": {
+      "optical_type": "",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": null,
+      "transmittance": 94,
+      "source": "catalogue"
+    },
+    "RM": {
+      "optical_type": "",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": null,
+      "transmittance": 94,
+      "source": "catalogue"
+    },
+    "R180": {
+      "optical_type": "",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": null,
+      "transmittance": 94,
+      "source": "catalogue"
+    },
+    "RA": {
+      "optical_type": "",
+      "beam_angle": 120,
+      "beam_angles": [
+        140,
+        120
+      ],
+      "efficiency": null,
+      "transmittance": 94,
+      "source": "catalogue"
+    },
+    "RE-M": {
+      "optical_type": "",
+      "beam_angle": 120,
+      "beam_angles": [
+        140,
+        120
+      ],
+      "efficiency": null,
+      "transmittance": 94,
+      "source": "catalogue"
+    },
+    "RH": {
+      "optical_type": "",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": null,
+      "transmittance": 94,
+      "source": "catalogue"
+    },
+    "RX-H": {
+      "optical_type": "",
+      "beam_angle": 140,
+      "beam_angles": [
+        140
+      ],
+      "efficiency": null,
+      "transmittance": 94,
+      "source": "catalogue"
+    },
+    "RE-P": {
+      "optical_type": "",
+      "beam_angle": 90,
+      "beam_angles": [
+        140,
+        90
+      ],
+      "efficiency": null,
+      "transmittance": 94,
+      "source": "catalogue"
+    },
+    "RL02": {
+      "optical_type": "",
+      "beam_angle": 90,
+      "beam_angles": [
+        140,
+        90
+      ],
+      "efficiency": null,
+      "transmittance": 94,
+      "source": "catalogue"
+    },
+    "TT-D": {
+      "optical_type": "lens",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TT-A": {
+      "optical_type": "lens",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "AT-A": {
+      "optical_type": "lens",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TB02": {
+      "optical_type": "",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": null,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TK13": {
+      "optical_type": "glass",
+      "beam_angle": 120,
+      "beam_angles": [
+        120
+      ],
+      "efficiency": 93,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "TK-N3": {
+      "optical_type": "lens",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "HB-F1": {
+      "optical_type": "lens",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "HB-F2": {
+      "optical_type": "lens",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "HB-F3": {
+      "optical_type": "lens",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "HB-F5": {
+      "optical_type": "lens",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "HB-H03": {
+      "optical_type": "lens",
+      "beam_angle": 60,
+      "beam_angles": [
+        60,
+        90,
+        120
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "HB-H02": {
+      "optical_type": "lens",
+      "beam_angle": 90,
+      "beam_angles": [
+        120,
+        90
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "HB-H": {
+      "optical_type": "lens",
+      "beam_angle": 90,
+      "beam_angles": [
+        120,
+        90
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "HE-H": {
+      "optical_type": "lens",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "HE-CC": {
+      "optical_type": "lens",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "HE-H02": {
+      "optical_type": "lens",
+      "beam_angle": 90,
+      "beam_angles": [
+        90
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "HB03": {
+      "optical_type": "lens",
+      "beam_angle": 120,
+      "beam_angles": [
+        120
+      ],
+      "efficiency": 95,
+      "transmittance": null,
+      "source": "catalogue"
+    },
+    "HB03-2": {
+      "optical_type": "",
+      "beam_angle": 120,
+      "beam_angles": [
+        120
+      ],
+      "efficiency": null,
+      "transmittance": null,
+      "source": "catalogue"
+    }
+  }
+}

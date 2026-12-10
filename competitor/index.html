@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="KCD 内部同行竞品对比工具">
+  <title>KCD 同行竞品对比器</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar no-print">
+    <a class="brand" href="/competitor/" aria-label="KCD 竞品对比器首页">
+      <span class="brand-mark">KCD</span>
+      <span class="brand-copy"><strong>同行竞品对比器</strong><small>COMPETITOR INTELLIGENCE</small></span>
+    </a>
+    <div class="topbar-meta">
+      <span class="local-dot"></span>
+      <span>本地销售工具</span>
+      <span class="divider"></span>
+      <span id="catalogueCount">2026 产品目录</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero no-print">
+      <div class="eyebrow">PRODUCT BENCHMARK · 产品基准分析</div>
+      <h1>看懂竞品，<span>讲清 KCD 优势。</span></h1>
+      <p>输入同行网站，自动识别产品、匹配同类型号，用双方公开参数生成有依据的销售对比报告。</p>
+    </section>
+
+    <section class="analyzer no-print" aria-labelledby="analyzerTitle">
+      <div class="analyzer-heading">
+        <div>
+          <span class="step-number">01</span>
+          <h2 id="analyzerTitle">获取竞品产品</h2>
+        </div>
+        <button class="text-button" id="demoButton" type="button">查看虚构示例 →</button>
+      </div>
+      <div class="tabs" role="tablist" aria-label="输入方式">
+        <button class="tab active" id="urlTab" type="button" role="tab" aria-selected="true" aria-controls="urlPanel">抓取网站</button>
+        <button class="tab" id="htmlTab" type="button" role="tab" aria-selected="false" aria-controls="htmlPanel">粘贴 HTML</button>
+      </div>
+      <div id="urlPanel" role="tabpanel" aria-labelledby="urlTab">
+        <form id="urlForm">
+          <label class="input-label" for="competitorUrl">竞品首页、产品列表页或单个产品页</label>
+          <div class="url-row">
+            <div class="url-input-wrap">
+              <span class="url-icon" aria-hidden="true">↗</span>
+              <input id="competitorUrl" name="url" type="text" inputmode="url" autocomplete="url" placeholder="例如：https://competitor.com/products/flood-light" required>
+            </div>
+            <label class="page-limit">抓取页数
+              <select id="maxPages" name="maxPages">
+                <option value="4">4 页</option>
+                <option value="8" selected>8 页</option>
+                <option value="12">12 页</option>
+                <option value="30">全站 · 30 页</option>
+                <option value="60">全站 · 60 页</option>
+                <option value="120">全站 · 120 页</option>
+                <option value="200">全站 · 最多 200 页</option>
+              </select>
+            </label>
+            <button class="primary-button" id="analyzeButton" type="submit"><span>开始分析</span><b>→</b></button>
+          </div>
+        </form>
+        <p class="input-hint">快速模式最多 12 页；全站模式最多 200 页、500 个产品，并读取分页和 sitemap，可能耗时数分钟。需要登录或验证码的网站请改用“粘贴 HTML”。</p>
+      </div>
+      <div id="htmlPanel" role="tabpanel" aria-labelledby="htmlTab" hidden>
+        <form id="htmlForm">
+          <div class="html-source-row">
+            <label class="input-label" for="sourceUrl">产品页来源网址（用于报告溯源）</label>
+            <input id="sourceUrl" type="text" inputmode="url" placeholder="https://competitor.com/product/model-100">
+          </div>
+          <label class="input-label" for="competitorHtml">在浏览器中复制产品页“网页源代码”或渲染后的 HTML</label>
+          <textarea id="competitorHtml" placeholder="粘贴包含产品名称、参数表或 Product 结构化数据的 HTML……" required></textarea>
+          <div class="html-actions">
+            <span>不会上传到其他服务，仅由本机对比器解析。</span>
+            <button class="primary-button" id="htmlAnalyzeButton" type="submit"><span>解析并对比</span><b>→</b></button>
+          </div>
+        </form>
+      </div>
+      <div class="progress" id="progress" hidden aria-live="polite">
+        <span class="spinner"></span>
+        <div class="progress-body">
+          <strong id="progressTitle">正在读取竞品网页</strong>
+          <small id="progressText">识别产品与参数，通常需要几秒到几十秒。</small>
+          <div class="progress-bar"><span id="progressFill"></span></div>
+          <small id="progressStats" class="progress-stats"></small>
+        </div>
+      </div>
+      <div class="error-box" id="errorBox" hidden role="alert"></div>
+    </section>
+
+    <section class="method no-print" id="methodSection">
+      <div class="method-item"><span>02</span><div><strong>同类匹配</strong><p>先分太阳能与市电，再按功率、亮度和电池规格匹配。</p></div></div>
+      <div class="method-item"><span>03</span><div><strong>证据对比</strong><p>展示双方原值与来源，未披露的信息不做强弱结论。</p></div></div>
+      <div class="method-item"><span>04</span><div><strong>销售输出</strong><p>提炼量化优势，导出报告或打印为 PDF 供客户沟通。</p></div></div>
+    </section>
+
+    <section id="report" class="report" hidden>
+      <div class="report-heading">
+        <div>
+          <div class="eyebrow">ANALYSIS REPORT · 对比报告</div>
+          <h2>竞品与 KCD 产品对照</h2>
+          <p id="reportMeta"></p>
+        </div>
+        <div class="report-actions no-print">
+          <button class="secondary-button" id="csvButton" type="button">导出 CSV</button>
+          <button class="secondary-button" id="htmlButton" type="button">导出报告</button>
+          <button class="dark-button" id="printButton" type="button">打印 / PDF</button>
+          <button class="icon-button" id="newAnalysisButton" type="button" title="新建分析" aria-label="新建分析">×</button>
+        </div>
+      </div>
+      <div id="demoNotice" class="demo-notice" hidden><strong>虚构示例</strong> 此报告只用于演示功能，不代表任何真实厂家或产品。</div>
+      <div class="stats" id="stats"></div>
+      <div id="warnings" class="warnings"></div>
+      <div id="strategyReview"></div>
+      <div class="workspace">
+        <aside class="product-sidebar no-print" aria-label="已识别竞品产品">
+          <div class="sidebar-heading"><h3>识别到的产品</h3><span id="productCount"></span></div>
+          <div class="sidebar-filters"><input class="product-search" id="productSearch" type="search" placeholder="搜索型号或品类"><select id="orientationFilter" aria-label="按版式筛选"><option value="">全部版式</option><option value="竖版">竖版</option><option value="横版">横版</option><option value="方版">方版</option><option value="未识别">版式未识别</option><option value="不按横竖版分类">路灯（不分类）</option></select><select id="structureFilter" aria-label="按太阳能结构筛选"><option value="">全部结构</option><option value="integrated">一体式</option><option value="split">分体式</option><option value="not-solar">非太阳能</option><option value="unknown">结构待确认</option></select><select id="installationFilter" aria-label="按安装方式筛选"><option value="">全部安装方式</option><option value="pole">灯杆</option><option value="adapter">转接柄</option><option value="straight-arm">直柄/直臂</option><option value="bracket">支架</option><option value="wall">壁装</option><option value="pendant">吊装</option><option value="portable">便携</option><option value="unknown">安装待确认</option></select><select id="opticalFilter" aria-label="按光学结构筛选"><option value="">全部光学结构</option><option value="glass">玻璃</option><option value="lens">透镜</option><option value="hybrid">玻璃+透镜</option><option value="optional">玻璃/透镜可选</option><option value="unknown">光学待确认</option></select></div>
+          <div id="productList" class="product-list"></div>
+        </aside>
+        <div id="comparisonDetail" class="comparison-detail"></div>
+      </div>
+      <section id="printAppendix" class="print-appendix"></section>
+    </section>
+  </main>
+
+  <footer class="no-print">
+    <span>KCD · Foshan Kaicheng Lighting Co., Ltd.</span>
+    <span>参数依据：KCD CATALOGUE-2026III 与所提供竞品网页</span>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
