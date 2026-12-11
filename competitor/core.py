@@ -77,13 +77,14 @@ CATEGORY_PATTERNS = [
                       r"(?:solar|gunes)[\w\s-]*kuc", r"kuc[\w\s-]*(?:solar|gunes)"]),
     ("solar-flood", [r"solar\s+(?:flood|security)\s*light", r"solar\s+floodlight", r"太阳能投光灯", r"太阳能泛光灯",
                      r"(?:solar|gunes)[\w\s-]*projektor", r"projektor[\w\s-]*(?:solar|gunes)"]),
-    ("high-bay", [r"high[\s-]*bay\s*light", r"\bufo\s+high[\s-]*bay\b", r"工矿灯", r"高棚灯"]),
+    ("high-bay", [r"high[\s-]*bay\s*light", r"\bufo\s+high[\s-]*bay\b", r"工矿[灯燈]", r"高棚[灯燈]", r"高天井[灯燈]"]),
     ("work-light", [r"\bwork\s*light\b", r"portable\s+(?:rechargeable\s+)?flood\s*light", r"工作灯", r"检修灯"]),
     ("garden-light", [r"(?:garden|pathway|lawn|bollard|pillar)\s*light", r"庭院灯", r"草坪灯", r"花园灯", r"柱灯",
+                      r"矮[燈灯]", r"花叢[燈灯]", r"庭[園园][燈灯]",
                       r"qazon[\w\s-]*isigi", r"bag[\w\s-]*isigi",
                       r"(?:tokme|plastik)[\w\s-]*fener"]),
-    ("flood-light", [r"\bflood[\s-]*light\b", r"\bfloodlight\b", r"投光灯", r"泛光灯", r"projektor"]),
-    ("street-light", [r"\b(?:street|road)\s*light\b", r"路灯", r"kuc[\w\s-]*isigi"]),
+    ("flood-light", [r"\bflood[\s-]*light\b", r"\bfloodlight\b", r"投光[燈灯]", r"泛光[燈灯]", r"projektor"]),
+    ("street-light", [r"\b(?:street|road)\s*light\b", r"路[燈灯]", r"kuc[\w\s-]*isigi"]),
 ]
 PRODUCT_URL_RE = re.compile(r"product|produit|produkt|producto|prodotto|produto|item|shop|light|lamp|solar|flood|street|bay|产品", re.I)
 EXCLUDED_URL_RE = re.compile(r"login|signin|account|cart|checkout|contact|about|privacy|terms|news|blog|article|category|tag|search|faq|support|download|\.(?:pdf|jpe?g|png|webp|gif|svg|zip)$", re.I)
@@ -698,7 +699,10 @@ def product_from_page(page, base_url, schema=None, fallback_name="", fallback_ur
     title_signal = normalize_latin(clean_text(schema.get("category", "")) + " " + title)
     category = detect_category(title_signal)
     source_url = fallback_url or base_url
-    image = first_image(schema.get("image")) or page.meta.get("og:image", "") or choose_page_image(page, title)
+    og_image = page.meta.get("og:image", "")
+    if og_image and re.search(r"default", og_image, re.I):
+        og_image = ""
+    image = first_image(schema.get("image")) or og_image or choose_page_image(page, title)
     title_watts = watts(title)
     specs = {
         "power_w": unique(title_watts or power_values(combined)),
@@ -762,7 +766,7 @@ def product_from_page(page, base_url, schema=None, fallback_name="", fallback_ur
         "installation_names": [INSTALLATION_ZH[item] for item in installation],
         "mount_style": detect_mount_style(title + " " + description + " " + visible[:12000]),
         "description": description,
-        "image": urljoin(source_url, image) if image else "",
+        "image": resolve_url(source_url, image) if image else "",
         "source_url": source_url,
         "specs": specs,
         "variants": competitor_variants,
@@ -788,10 +792,14 @@ def numbers_after_label(text, label, unit):
 
 
 def power_values(text):
-    labels = r"(?:Total\s+Watt|Rated\s+Power|Power|Wattage)"
+    labels = r"(?:Total\s+Watt|Rated\s+Power|Power|Wattage|電力瓦[數数]|功[率]|瓦[數数]|光[源緣])"
     following_labels = r"(?:LED\s+Type|Voltage|Luminous\s+Flux|Luminous\s+Efficacy|Lumen|Battery|Solar\s+Panel|Rating|IP\s+Rating|Service\s+Life|Color\s+Temperature|Power\s+Factor|CCT|CRI|Lumen\s+Maintenance|Driver|Housing|Body\s+Color|Beam\s+Angle|Working\s+Temperature|Storage\s+Temperature|Surge\s+Protection|Model|Description|Application)"
     found = []
     for match in re.finditer(labels + r"\s*[:：]?\s*(.{0,400}?)(?=\b" + following_labels + r"\b|$)", text, re.I):
+        found.extend(watts(match.group(1)))
+    # 中文等无英文结束标签、且标签距结尾超过窗口的场景：直接取中文标签后短窗口内的功率
+    chinese_labels = r"(?:電力瓦[數数]|功[率]|瓦[數数]|光[源緣])"
+    for match in re.finditer(chinese_labels + r"\s*[:：]?\s*(.{0,60})", text, re.I):
         found.extend(watts(match.group(1)))
     return unique(found)
 
@@ -845,10 +853,29 @@ def active_nav_category(html, base_url):
     return ""
 
 
+def breadcrumb_category(html):
+    """从面包屑导航提取当前产品品类。
+
+    面包屑以“首頁/首页/Home”为起点，末级通常是产品型号，倒数第二级是品类；
+    取起点后窗口内的锚点文本，倒序找到第一个可识别的品类。
+    """
+    anchor = re.search(r"(?is)<a[^>]*>\s*(?:首頁|首页|home)\s*</a>", html)
+    if not anchor:
+        return ""
+    window = html[anchor.start(): anchor.start() + 2500]
+    labels = re.findall(r"(?is)<a[^>]*>(.*?)</a>", window)
+    for raw in reversed(labels):
+        label = clean_text(re.sub(r"(?s)<[^>]+>", " ", raw))
+        detected = detect_category(label)
+        if detected in CATALOGUE_CATEGORIES:
+            return detected
+    return ""
+
+
 def parse_page(html, base_url, category_hint="", fallback_name="", allow_sparse=False):
     parser = PageParser()
     parser.feed(html)
-    category_hint = category_hint or active_nav_category(html, base_url)
+    category_hint = category_hint or active_nav_category(html, base_url) or breadcrumb_category(html)
     schemas = []
     for raw in parser.json_scripts:
         try:
@@ -994,6 +1021,30 @@ def normalise_input_url(value):
 COLLECTION_PRODUCT_RE = re.compile(r"/collections/[^/]+/products/([^/]+)")
 
 
+def resolve_url(base_url, href):
+    """解析页面链接。
+
+    部分站点把“相对于站点根”的链接写成无前置斜杠的相对路径（如 tw/product/detail/x），
+    标准 urljoin 在深层页面会以当前文档目录为基准，拼出重复路径（.../tw/product/info/tw/product/...）导致全部 404。
+    检测到该情况时改用站点根作为基准重新解析。
+    """
+    if not href:
+        return base_url
+    href = href.strip()
+    joined = urljoin(base_url, href)
+    if href.startswith(("http://", "https://", "//", "/", "#", "javascript:", "mailto:", "tel:", "data:")):
+        return joined
+    base_segments = [segment for segment in urlparse(base_url).path.split("/") if segment]
+    first = href.split("/", 1)[0].lower()
+    joined_segments = [segment for segment in urlparse(joined).path.split("/") if segment]
+    starts_with_site_root = bool(base_segments) and first == base_segments[0].lower()
+    has_repeated_segment = len(joined_segments) != len(set(joined_segments))
+    if starts_with_site_root or has_repeated_segment:
+        parsed = urlparse(base_url)
+        joined = urljoin(f"{parsed.scheme}://{parsed.netloc}/", href)
+    return joined
+
+
 def canonicalize_product_url(absolute):
     """Shopify 同一产品有 /collections/<集合>/products/<产品> 与 /products/<产品> 两个URL，归一化到后者以避免重复抓取。"""
     return COLLECTION_PRODUCT_RE.sub(r"/products/\1", absolute)
@@ -1004,7 +1055,7 @@ def link_candidates(parser, base_url, full_site=False):
     found = {}
     excluded = FULL_EXCLUDED_URL_RE if full_site else EXCLUDED_URL_RE
     for link in parser.links:
-        absolute = canonicalize_product_url(urljoin(base_url, link["href"]).split("#")[0])
+        absolute = canonicalize_product_url(resolve_url(base_url, link["href"]).split("#")[0])
         parsed = urlparse(absolute)
         if parsed.scheme not in ("http", "https") or parsed.netloc != origin.netloc or excluded.search(absolute) or RESOURCE_URL_RE.search(parsed.path):
             continue
@@ -1075,7 +1126,7 @@ def listing_products(parser, base_url):
         name = clean_text(link["text"])
         if detect_category(name) not in CATALOGUE_CATEGORIES or not (watts(name) or MODEL_RE.search(name)):
             continue
-        url = urljoin(base_url, link["href"]).split("#")[0]
+        url = resolve_url(base_url, link["href"]).split("#")[0]
         results.append(product_from_page(parser, url, fallback_name=name, fallback_url=url))
     return results
 
