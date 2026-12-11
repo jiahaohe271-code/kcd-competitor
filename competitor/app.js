@@ -152,6 +152,26 @@ async function analyzeStream(payload, onProgress) {
   throw lastError;
 }
 
+async function analyzeAsync(payload, onProgress) {
+  const { task_id } = await api("/api/analyze-async", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload),
+  });
+  // 短轮询：每个请求都很短，从根本上规避代理读取超时与长连接被断开
+  while (true) {
+    await new Promise(resolve => setTimeout(resolve, 1500));
+    const task = await api(`/api/task/${encodeURIComponent(task_id)}`);
+    if (task.progress) onProgress(task.progress);
+    if (task.status === "done") return task.report;
+    if (task.status === "error") {
+      const error = new Error(task.error || "分析失败");
+      error.retryable = false;
+      throw error;
+    }
+  }
+}
+
 function hideError() { $("errorBox").hidden = true; }
 function showError(error) {
   $("errorBox").textContent = error.message || String(error);
@@ -180,7 +200,7 @@ $("urlForm").addEventListener("submit", event => {
   event.preventDefault();
   const url = $("competitorUrl").value.trim();
   if (!url) return showError(new Error("请输入竞品网址"));
-  runAnalysis(() => analyzeStream(
+  runAnalysis(() => analyzeAsync(
     { url, max_pages: Number($("maxPages").value), full_site: Number($("maxPages").value) > 12 },
     updateProgress
   ));

@@ -3,6 +3,8 @@ import json
 import mimetypes
 import os
 import threading
+import time
+import uuid
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlparse
@@ -18,6 +20,77 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 MAX_BODY = 5 * 1024 * 1024
 IMAGE_CACHE = {}
+
+# 异步分析任务存储：把可能耗时数分钟的分析放到后台线程，前端用短轮询查询，
+# 规避 Cloudflare/代理对单个请求的读取超时（524）及长连接被断开的问题。
+TASKS = {}
+TASKS_LOCK = threading.Lock()
+TASK_TTL = 30 * 60
+MAX_TASKS = 20
+
+
+def _prune_tasks():
+    now = time.time()
+    for task_id in [tid for tid, task in TASKS.items() if now - task["updated_at"] > TASK_TTL]:
+        TASKS.pop(task_id, None)
+    if len(TASKS) > MAX_TASKS:
+        finished = sorted((task for task in TASKS.values() if task["status"] != "running"),
+                          key=lambda task: task["updated_at"])
+        for task in finished[: len(TASKS) - MAX_TASKS]:
+            TASKS.pop(task["id"], None)
+
+
+def start_analysis_task(url, max_pages, full_site, allow_private):
+    task_id = uuid.uuid4().hex
+    task = {
+        "id": task_id,
+        "status": "running",
+        "progress": None,
+        "report": None,
+        "error": None,
+        "created_at": time.time(),
+        "updated_at": time.time(),
+    }
+    with TASKS_LOCK:
+        _prune_tasks()
+        TASKS[task_id] = task
+
+    def run():
+        try:
+            def on_progress(progress):
+                with TASKS_LOCK:
+                    task["progress"] = progress
+                    task["updated_at"] = time.time()
+
+            report = analyze_website(
+                url, max_pages=max_pages, allow_private=allow_private,
+                full_site=full_site, on_progress=on_progress)
+            with TASKS_LOCK:
+                task["status"] = "done"
+                task["report"] = report
+                task["updated_at"] = time.time()
+        except Exception as error:
+            with TASKS_LOCK:
+                task["status"] = "error"
+                task["error"] = str(error)
+                task["updated_at"] = time.time()
+
+    threading.Thread(target=run, daemon=True).start()
+    return task_id
+
+
+def get_task(task_id):
+    with TASKS_LOCK:
+        task = TASKS.get(task_id)
+        if not task:
+            return None
+        return {
+            "id": task["id"],
+            "status": task["status"],
+            "progress": task["progress"],
+            "report": task["report"],
+            "error": task["error"],
+        }
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -48,6 +121,12 @@ class Handler(BaseHTTPRequestHandler):
             return self.send_json(demo_report())
         if path == "/api/learning-status":
             return self.send_json(leave_one_out_accuracy())
+        if path.startswith("/api/task/"):
+            task_id = unquote(path[len("/api/task/"):]).strip("/")
+            task = get_task(task_id)
+            if not task:
+                return self.send_json({"error": "任务不存在或已过期，请重新分析。"}, status=404)
+            return self.send_json(task)
         if path == "/competitor" or path == "/competitor/":
             return self.send_file(HERE / "index.html")
         if path.startswith("/competitor/"):
@@ -70,6 +149,15 @@ class Handler(BaseHTTPRequestHandler):
                 allow_private = os.environ.get("KCD_ALLOW_PRIVATE") == "1"
                 report = analyze_website(url, max_pages=max_pages, allow_private=allow_private, full_site=full_site)
                 return self.send_json(report)
+            if path == "/api/analyze-async":
+                url = str(payload.get("url", "")).strip()
+                if not url:
+                    raise ValueError("请输入竞品网站或产品页网址")
+                max_pages = int(payload.get("max_pages", 8))
+                full_site = bool(payload.get("full_site", False))
+                allow_private = os.environ.get("KCD_ALLOW_PRIVATE") == "1"
+                task_id = start_analysis_task(url, max_pages, full_site, allow_private)
+                return self.send_json({"task_id": task_id})
             if path == "/api/analyze-stream":
                 url = str(payload.get("url", "")).strip()
                 if not url:
