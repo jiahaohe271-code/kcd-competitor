@@ -90,11 +90,11 @@ class Handler(BaseHTTPRequestHandler):
                     with write_lock:
                         self.send_sse(event, payload)
 
-                # 每 15 秒发送 SSE 注释心跳，防止长分析期间被代理层按空闲超时断开
+                # 每 8 秒发送 SSE 注释心跳，防止长分析期间被代理层按空闲超时断开
                 stop_heartbeat = threading.Event()
 
                 def heartbeat():
-                    while not stop_heartbeat.wait(15):
+                    while not stop_heartbeat.wait(8):
                         try:
                             with write_lock:
                                 self.wfile.write(b": keepalive\n\n")
