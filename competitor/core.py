@@ -90,6 +90,11 @@ PRODUCT_URL_RE = re.compile(r"product|produit|produkt|producto|prodotto|produto|
 EXCLUDED_URL_RE = re.compile(r"login|signin|account|cart|checkout|contact|about|privacy|terms|news|blog|article|category|tag|search|faq|support|download|\.(?:pdf|jpe?g|png|webp|gif|svg|zip)$", re.I)
 FULL_EXCLUDED_URL_RE = re.compile(r"login|signin|account|cart|checkout|contact|about|privacy|terms|news|blog|article|search|faq|support|download|\.(?:pdf|jpe?g|png|webp|gif|svg|zip)$", re.I)
 RESOURCE_URL_RE = re.compile(r"/uploads?/|/cpimage/|/files?/", re.I)
+# 语言切换按钮常用的纯相对链接（如 href="en"），需在拼接前跳过，避免误拼成 detail/en
+LANGUAGE_SWITCH_CODES = {
+    "en", "tw", "zh", "cn", "jp", "ja", "de", "fr", "es", "ru", "ar", "tr",
+    "az", "vi", "th", "ko", "pt", "it", "nl", "pl", "id", "ms", "hk",
+}
 MODEL_RE = re.compile(r"(?<![A-Z0-9])(?!LED\b|IP\d|CCT\b|AC\b|DC\b)([A-Z]{1,6}(?:-[A-Z0-9]{1,8}){1,4}|[A-Z]{1,5}\d[A-Z0-9-]{1,15})(?![A-Z0-9])")
 
 
@@ -891,7 +896,11 @@ def parse_page(html, base_url, category_hint="", fallback_name="", allow_sparse=
         path = urlparse(base_url).path
         product_signal = bool(candidate["category"] and (candidate["model"] or candidate["specs"]["power_w"] or candidate["specs"]["lumen_lm"]))
         generic_titles = {"solar flood light", "solar street light", "flood light", "street light", "high bay light", "work light", "garden light"}
-        has_detail_links = any(re.search(r"productshow|product[-_]?detail", link["href"], re.I) for link in parser.links)
+        detail_pattern = r"productshow|product[-_/]?detail|/products?/(?!info|list|category|index|page)[A-Za-z0-9_]+"
+        current_is_detail = bool(re.search(detail_pattern, path, re.I))
+        # 当前页不是详情页、却又包含大量详情链接时，判定为集合页，避免把集合页本身当成产品
+        has_detail_links = not current_is_detail and any(
+            re.search(detail_pattern, link["href"], re.I) for link in parser.links)
         sparse_signal = bool(allow_sparse and fallback_name and candidate["category"] and candidate["image"])
         if (product_signal or sparse_signal) and path.strip("/") and (candidate["name"].lower() not in generic_titles or sparse_signal) and not has_detail_links:
             if sparse_signal and not any(candidate["specs"].get(key) for key in ("power_w", "lumen_lm", "efficacy_lm_w", "solar_panel_w", "battery_wh", "power_factor", "surge_kv")):
@@ -1055,6 +1064,8 @@ def link_candidates(parser, base_url, full_site=False):
     found = {}
     excluded = FULL_EXCLUDED_URL_RE if full_site else EXCLUDED_URL_RE
     for link in parser.links:
+        if link["href"].strip().lower() in LANGUAGE_SWITCH_CODES:
+            continue
         absolute = canonicalize_product_url(resolve_url(base_url, link["href"]).split("#")[0])
         parsed = urlparse(absolute)
         if parsed.scheme not in ("http", "https") or parsed.netloc != origin.netloc or excluded.search(absolute) or RESOURCE_URL_RE.search(parsed.path):
