@@ -2,6 +2,7 @@ import argparse
 import json
 import mimetypes
 import os
+import threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlparse
@@ -82,16 +83,40 @@ class Handler(BaseHTTPRequestHandler):
                 self.send_header("Connection", "close")
                 self.send_header("X-Accel-Buffering", "no")
                 self.end_headers()
+
+                write_lock = threading.Lock()
+
+                def locked_sse(event, payload):
+                    with write_lock:
+                        self.send_sse(event, payload)
+
+                # 每 15 秒发送 SSE 注释心跳，防止长分析期间被代理层按空闲超时断开
+                stop_heartbeat = threading.Event()
+
+                def heartbeat():
+                    while not stop_heartbeat.wait(15):
+                        try:
+                            with write_lock:
+                                self.wfile.write(b": keepalive\n\n")
+                                self.wfile.flush()
+                        except Exception:
+                            break
+
+                beat_thread = threading.Thread(target=heartbeat, daemon=True)
+                beat_thread.start()
                 try:
                     report = analyze_website(
                         url, max_pages=max_pages, allow_private=allow_private,
-                        full_site=full_site, on_progress=lambda progress: self.send_sse("progress", progress))
-                    self.send_sse("result", report)
+                        full_site=full_site, on_progress=lambda progress: locked_sse("progress", progress))
+                    with write_lock:
+                        self.send_sse("result", report)
                 except Exception as error:
                     try:
-                        self.send_sse("error", {"error": str(error)})
+                        locked_sse("error", {"error": str(error)})
                     except Exception:
                         pass
+                finally:
+                    stop_heartbeat.set()
                 self.close_connection = True
                 return
             if path == "/api/analyze-html":

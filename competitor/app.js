@@ -81,46 +81,75 @@ function updateProgress(progress) {
 }
 
 async function analyzeStream(payload, onProgress) {
-  const response = await fetch("/api/analyze-stream", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(payload),
-  });
-  if (!response.ok || !response.body) {
-    let detail = "";
-    try { detail = (await response.json()).error; } catch {}
-    throw new Error(detail || `请求失败（HTTP ${response.status}）`);
-  }
-  const reader = response.body.getReader();
-  const decoder = new TextDecoder("utf-8");
-  let buffer = "";
-  let result = null;
-  try {
-    while (result === null) {
-      const { value, done } = await reader.read();
-      if (done) break;
-      buffer += decoder.decode(value, { stream: true });
-      const chunks = buffer.split("\n\n");
-      buffer = chunks.pop() || "";
-      for (const chunk of chunks) {
-        let event = "message";
-        const dataLines = [];
-        for (const line of chunk.split("\n")) {
-          if (line.startsWith("event:")) event = line.slice(6).trim();
-          else if (line.startsWith("data:")) dataLines.push(line.slice(5).trim());
-        }
-        if (!dataLines.length) continue;
-        const data = JSON.parse(dataLines.join("\n"));
-        if (event === "progress") onProgress(data);
-        else if (event === "result") { result = data; break; }
-        else if (event === "error") throw new Error(data.error || "分析失败");
-      }
+  async function attempt() {
+    const response = await fetch("/api/analyze-stream", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+    });
+    if (!response.ok || !response.body) {
+      let detail = "";
+      try { detail = (await response.json()).error; } catch {}
+      const error = new Error(detail || `请求失败（HTTP ${response.status}）`);
+      error.retryable = !detail;
+      throw error;
     }
-  } finally {
-    reader.cancel().catch(() => {});
+    const reader = response.body.getReader();
+    const decoder = new TextDecoder("utf-8");
+    let buffer = "";
+    let result = null;
+    try {
+      while (result === null) {
+        const { value, done } = await reader.read();
+        if (done) break;
+        buffer += decoder.decode(value, { stream: true });
+        const chunks = buffer.split("\n\n");
+        buffer = chunks.pop() || "";
+        for (const chunk of chunks) {
+          let event = "message";
+          const dataLines = [];
+          for (const line of chunk.split("\n")) {
+            if (line.startsWith("event:")) event = line.slice(6).trim();
+            else if (line.startsWith("data:")) dataLines.push(line.slice(5).trim());
+          }
+          if (!dataLines.length) continue;
+          const data = JSON.parse(dataLines.join("\n"));
+          if (event === "progress") onProgress(data);
+          else if (event === "result") { result = data; break; }
+          else if (event === "error") {
+            const businessError = new Error(data.error || "分析失败");
+            businessError.retryable = false;
+            throw businessError;
+          }
+        }
+      }
+    } finally {
+      reader.cancel().catch(() => {});
+    }
+    if (!result) {
+      const error = new Error("连接中断，未收到分析结果");
+      error.retryable = true;
+      throw error;
+    }
+    return result;
   }
-  if (!result) throw new Error("连接中断，未收到分析结果");
-  return result;
+
+  const maxAttempts = 3;
+  let lastError = null;
+  for (let attemptIndex = 1; attemptIndex <= maxAttempts; attemptIndex++) {
+    try {
+      return await attempt();
+    } catch (error) {
+      lastError = error;
+      if (error.retryable === false || attemptIndex === maxAttempts) throw error;
+      onProgress({
+        stage: "crawl",
+        message: `网络连接中断，正在自动重试（第 ${attemptIndex + 1}/${maxAttempts} 次）…`,
+      });
+      await new Promise(resolve => setTimeout(resolve, 2000));
+    }
+  }
+  throw lastError;
 }
 
 function hideError() { $("errorBox").hidden = true; }
