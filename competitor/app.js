@@ -152,16 +152,39 @@ async function analyzeStream(payload, onProgress) {
   throw lastError;
 }
 
+async function postWithRetry(path, body, retries = 4) {
+  for (let attempt = 0; attempt <= retries; attempt++) {
+    try {
+      return await api(path, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(body),
+      });
+    } catch (error) {
+      if (attempt === retries) throw error;
+      await new Promise(resolve => setTimeout(resolve, 2000));
+    }
+  }
+}
+
+async function pollTaskWithRetry(taskId, retries = 6) {
+  for (let attempt = 0; attempt <= retries; attempt++) {
+    try {
+      return await api(`/api/task/${encodeURIComponent(taskId)}`);
+    } catch (error) {
+      // 网关瞬时错误（502/503/520/524 等）：后台任务仍在运行，重试本次轮询即可
+      if (attempt === retries) throw error;
+      await new Promise(resolve => setTimeout(resolve, 2000));
+    }
+  }
+}
+
 async function analyzeAsync(payload, onProgress) {
-  const { task_id } = await api("/api/analyze-async", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(payload),
-  });
+  const { task_id } = await postWithRetry("/api/analyze-async", payload);
   // 短轮询：每个请求都很短，从根本上规避代理读取超时与长连接被断开
   while (true) {
     await new Promise(resolve => setTimeout(resolve, 1500));
-    const task = await api(`/api/task/${encodeURIComponent(task_id)}`);
+    const task = await pollTaskWithRetry(task_id);
     if (task.progress) onProgress(task.progress);
     if (task.status === "done") return task.report;
     if (task.status === "error") {
